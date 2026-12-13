@@ -33,12 +33,12 @@ URLs: `/en/ai-workshop-for-ceos`, `/et/tehisintellekti-koolitus-juhtidele`, `/fi
 ## Forms
 
 Booking and checklist forms post JSON to `VITE_FORM_ENDPOINT` when it is set at build time. Without it they open a
-`mailto:` to `CONTACT_EMAIL`, so no request is lost. No payment yet: Stripe and invoicing are a next step (see PRD F6).
+`mailto:` to `CONTACT_EMAIL`, so no request is lost. Payment is by invoice only for now; card checkout (Stripe) is a later step (PRD F6).
 
 ## Open items
 
 - Trainer photo, bio lines, quote, LinkedIn link (marked TODO in `src/content/en.ts`).
 - Testimonials and participant logos after the pilot groups. The section is left out until they exist.
-- Privacy policy and terms of sale pages, cookie consent, analytics (PRD section 6).
+- Terms of sale page (cancellation and transfer policy). The privacy policy exists in all three languages (`src/content/privacy.ts`); the company is `COMPANY` in `src/lib/config.ts`. Add the registry code there. Cookie consent is not needed while the site sets no cookies and has no analytics. If analytics, a booking widget or card payments are added, update the policy first.
 - Native review of the Estonian and Finnish copy before launch.
 - VAT rules for online sessions sold to Finnish companies (PRD Q4).

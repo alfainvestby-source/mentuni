@@ -3,7 +3,7 @@ import { CalendarDays, Check, Loader2 } from "lucide-react";
 import type { Content } from "../content";
 import { CONTACT_EMAIL, SESSIONS, type City } from "../lib/config";
 import { submitLead, validEmail } from "../lib/forms";
-import { LOCALE, type Lang } from "../lib/i18n";
+import { LOCALE, privacyPathFor, type Lang } from "../lib/i18n";
 
 const fmtDate = (iso: string, lang: Lang) =>
   new Intl.DateTimeFormat(LOCALE[lang], { day: "numeric", month: "long", year: "numeric" }).format(new Date(iso));
@@ -97,6 +97,7 @@ export default function Booking({ c, lang }: { c: Content; lang: Lang }) {
       <label className="flex items-start gap-2 text-[13px] text-ink/75">
         <input type="checkbox" name="privateGroup" value="yes" className="mt-0.5 h-4 w-4 accent-[rgb(79,70,229)]" /> {f.privateGroup}
       </label>
+      <p className="text-[12px] text-muted">{f.privacyNote} <a href={privacyPathFor(lang)} className="underline underline-offset-2 hover:text-ink">{f.privacyLink}</a></p>
       {state === "error" && <p role="alert" className="text-[13px] text-red-600">{msg}</p>}
       <button type="submit" disabled={state === "sending"} className="inline-flex items-center gap-2 rounded-md bg-primary px-5 py-3 text-[14px] font-medium text-white shadow-sm transition hover:bg-primary-2 disabled:opacity-60">
         {state === "sending" ? (<><Loader2 className="h-4 w-4 animate-spin" /> {f.sending}</>) : f.submit}

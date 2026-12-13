@@ -16,3 +16,10 @@ export type Session = {
 // Add real groups here. While the list is empty the page shows the
 // "dates announced soon" message and the waitlist form.
 export const SESSIONS: Session[] = [];
+
+export const COMPANY = {
+  name: "Altro Capital OÜ",
+  // TODO(owner): add the Estonian registry code. It is shown in the privacy policy once set.
+  regCode: "",
+  address: "Kirsi 8-117, 10616 Tallinn, Estonia",
+};

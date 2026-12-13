@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, Check, Layers, FileText, ClipboardCheck, Workflow, CalendarCheck, Mail, Plus, ShieldCheck, Loader2, UserRound, Sparkles, Quote } from "lucide-react";
 import type { Content } from "../content";
-import { CONTACT_EMAIL } from "../lib/config";
+import { COMPANY, CONTACT_EMAIL } from "../lib/config";
+import { privacyPathFor } from "../lib/i18n";
 import { submitLead, validEmail } from "../lib/forms";
 import type { Lang } from "../lib/i18n";
 import { LangSwitch } from "./Nav";
@@ -484,11 +485,13 @@ export function Footer({ c, lang }: { c: Content; lang: Lang }) {
               <div className="text-[10px] font-medium uppercase tracking-[0.14em] text-white/40">{c.ui.footer.contact}</div>
               <ul className="mt-4 space-y-2.5">
                 <li><a href={`mailto:${CONTACT_EMAIL}`} className="text-[13px] text-white/85 hover:text-accent">{CONTACT_EMAIL}</a></li>
+                <li className="text-[13px] leading-relaxed text-white/55">{COMPANY.name}<br />{COMPANY.address}</li>
+                <li><a href={privacyPathFor(lang)} className="text-[13px] text-white/85 hover:text-accent">{c.ui.footer.privacy}</a></li>
               </ul>
             </div>
           </div>
           <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 text-[12px] text-white/45 md:flex-row md:items-center md:justify-between">
-            <span>© {new Date().getFullYear()} {c.ui.footer.rights}</span>
+            <span>© {new Date().getFullYear()} {COMPANY.name}</span>
             <LangSwitch lang={lang} dark />
           </div>
         </div>

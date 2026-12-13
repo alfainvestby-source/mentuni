@@ -9,6 +9,13 @@ export const SLUGS: Record<Lang, string> = {
   fi: "tekoalykoulutus-toimitusjohtajille",
 };
 
+export const PRIVACY_SLUGS: Record<Lang, string> = {
+  en: "privacy-policy",
+  et: "privaatsuspoliitika",
+  fi: "tietosuojaseloste",
+};
+export const privacyPathFor = (l: Lang) => `/${l}/${PRIVACY_SLUGS[l]}`;
+
 export const LOCALE: Record<Lang, string> = { en: "en", et: "et-EE", fi: "fi-FI" };
 export const LANG_NAME: Record<Lang, string> = { en: "English", et: "Eesti", fi: "Suomi" };
 

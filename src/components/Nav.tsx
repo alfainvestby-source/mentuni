@@ -4,13 +4,13 @@ import type { Content } from "../content";
 import { LANGS, LANG_NAME, pathFor, type Lang } from "../lib/i18n";
 import { Btn, Logo } from "./ui";
 
-export function LangSwitch({ lang, dark }: { lang: Lang; dark?: boolean }) {
+export function LangSwitch({ lang, dark, pathFn = pathFor }: { lang: Lang; dark?: boolean; pathFn?: (l: Lang) => string }) {
   return (
     <div className={`flex items-center gap-0.5 text-[12px] font-medium ${dark ? "text-white/60" : "text-muted"}`} aria-label="Language">
       {LANGS.map((l) => (
         <a
           key={l}
-          href={pathFor(l)}
+          href={pathFn(l)}
           hrefLang={l}
           lang={l}
           title={LANG_NAME[l]}
