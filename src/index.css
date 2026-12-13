@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Mentuni brand, RGB channels. Change here to re-brand the whole page. */
+  --primary: 79 70 229;     /* indigo */
+  --primary-2: 99 102 241;
+  --accent: 251 191 36;     /* amber */
+  --ink: 15 23 42;
+  --dark: 17 16 51;
+  --dark-2: 30 27 75;
+  --mist: 245 246 252;
+  --muted: 110 116 140;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: rgb(var(--ink)); background: #fff; -webkit-font-smoothing: antialiased; }
+::selection { background: rgb(var(--accent) / 0.4); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

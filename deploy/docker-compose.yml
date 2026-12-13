@@ -1,0 +1,28 @@
+# Mentuni (static Vite SPA served by nginx).
+# Routed by the Traefik in /docker/n8n, like presslio, majengo and kugusa.
+services:
+  mentuni:
+    image: nginx:1.27-alpine
+    container_name: mentuni
+    restart: unless-stopped
+    volumes:
+      - ./app:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - n8n_default
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=n8n_default
+      - traefik.http.routers.mentuni.entrypoints=websecure
+      - traefik.http.routers.mentuni.rule=Host(`www.mentuni.com`) || Host(`mentuni.com`)
+      - traefik.http.routers.mentuni.tls=true
+      - traefik.http.routers.mentuni.tls.certresolver=mytlschallenge
+      # mentuni.com -> https://www.mentuni.com (canonical host)
+      - traefik.http.routers.mentuni.middlewares=mentuni-www
+      - traefik.http.middlewares.mentuni-www.redirectregex.regex=^https?://mentuni\.com/(.*)
+      - traefik.http.middlewares.mentuni-www.redirectregex.replacement=https://www.mentuni.com/$${1}
+      - traefik.http.middlewares.mentuni-www.redirectregex.permanent=true
+      - traefik.http.services.mentuni.loadbalancer.server.port=80
+networks:
+  n8n_default:
+    external: true
