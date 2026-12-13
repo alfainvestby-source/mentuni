@@ -29,7 +29,7 @@ export default function Privacy({ lang }: { lang: Lang }) {
     <div className="min-h-screen bg-white text-ink antialiased">
       <header className="border-b border-black/[.06]">
         <div className="mx-auto flex max-w-3xl items-center justify-between px-5 py-3">
-          <Link to={pathFor(lang)} aria-label="Mentuni"><Logo className="h-7" /></Link>
+          <Link to={pathFor(lang)} aria-label="Mentuni"><Logo className="h-6" /></Link>
           <LangSwitch lang={lang} pathFn={privacyPathFor} />
         </div>
       </header>

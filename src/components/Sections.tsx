@@ -460,7 +460,7 @@ export function Footer({ c, lang }: { c: Content; lang: Lang }) {
         <div className="mx-auto max-w-6xl px-5 pb-8">
           <div className="grid gap-10 border-t border-white/10 pt-10 md:grid-cols-[1.4fr_1fr_1fr]">
             <div>
-              <Logo light className="h-8" />
+              <Logo light className="h-7" />
               <p className="mt-4 max-w-xs text-[13px] leading-relaxed text-white/55">{c.ui.footer.tagline}</p>
             </div>
             <div>

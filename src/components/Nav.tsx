@@ -41,7 +41,7 @@ export default function Nav({ c, lang }: { c: Content; lang: Lang }) {
             : "mt-0 w-full bg-white px-5 py-2.5 md:px-8"
         }`}
       >
-        <a href="#top" aria-label="Mentuni"><Logo className={scrolled ? "h-6" : "h-7"} /></a>
+        <a href="#top" aria-label="Mentuni"><Logo className={scrolled ? "h-5" : "h-6"} /></a>
         <nav className="hidden items-center gap-5 lg:flex">
           {c.nav.map((n) => (
             <a key={n.href} href={n.href} className="text-[13px] text-ink/60 transition-colors hover:text-ink">{n.label}</a>

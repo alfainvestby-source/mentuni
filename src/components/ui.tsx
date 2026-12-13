@@ -43,14 +43,15 @@ export function Btn({ href, children, variant = "dark", className = "", onClick 
   );
 }
 
-export function Logo({ light, className = "h-7" }: { light?: boolean; className?: string }) {
+export function Logo({ light, className = "h-6" }: { light?: boolean; className?: string }) {
   return (
     <span className={`inline-flex items-center gap-2 font-semibold tracking-[-0.04em] ${light ? "text-white" : "text-ink"}`}>
-      <svg viewBox="0 0 64 64" className={className} aria-hidden>
-        <rect width="64" height="64" rx="14" fill={light ? "#fbbf24" : "#1e1b4b"} />
-        <path d="M14 46V20l18 18 18-18v26" fill="none" stroke={light ? "#1e1b4b" : "#fbbf24"} strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
+      <svg viewBox="108 123 772 312" className={className} aria-hidden>
+        <path d="M111 278L264 127V280L111 430Z" fill="#10a56b" />
+        <path d="M264 280L417 126H571V280L417 432H264Z" fill="#f7c61a" />
+        <path d="M571 280L724 126H877V432H571Z" fill="#f28c5e" />
       </svg>
-      <span className="text-[19px] leading-none">mentuni</span>
+      <span className="text-[21px] leading-none">mentuni</span>
     </span>
   );
 }
