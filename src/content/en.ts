@@ -12,6 +12,7 @@ export const en = {
   },
   ui: {
     langLabel: "Language",
+    bookShort: "Book",
     menu: "Menu",
     reserve: "Reserve your seat",
     seeAgenda: "See the agenda",
@@ -72,6 +73,7 @@ export const en = {
     sub: "A hands-on 4-hour workshop for CEOs, in groups of just 2–4. Bring your laptop and your real work. Leave with Claude or ChatGPT set up and running in your daily routine, and a 30-day plan to bring it into your leadership team.",
     facts: ["4 hours", "2–4 CEOs per group", "Tallinn, Helsinki or online", "Estonian, Finnish or English", "€500 + VAT"],
   },
+  tickerLabel: "You'll work on",
   ticker: ["Board memo", "Investor update", "Inbox digest", "Morning briefing", "Meeting prep", "Competitor brief", "Decision support", "Role Context Document", "Weekly business pulse", "30-day plan"],
   problem: {
     h2: "Your company has an AI strategy. Do you?",
@@ -91,6 +93,7 @@ export const en = {
     eyebrow: "Outcome",
     h2a: "What you",
     h2b: "walk out with",
+    intro: "Everything is built on your own documents and decisions, so you can use it the next morning.",
     items: [
       { title: "Your personal AI stack, configured", text: "Assistant, search, meeting notes and voice set up on your laptop and phone, connected to your email and calendar.", chips: ["Assistant", "Search", "Meeting notes", "Voice", "Email + calendar"] },
       { title: "Your Role Context Document", text: "A 1–2 page brief that teaches your AI who you are, how you write and what your company does. It makes every answer better from day one.", chips: ["Who you are", "How you write", "What your company does"] },

@@ -13,12 +13,15 @@ export default {
         ink: c("ink"),
         dark: { DEFAULT: c("dark"), 2: c("dark-2") },
         mist: c("mist"),
+        paper: c("paper"),
         muted: c("muted"),
       },
       keyframes: {
         marquee: { from: { transform: "translateX(0)" }, to: { transform: "translateX(-50%)" } },
         rise: { from: { opacity: "0", transform: "translateY(8px)" }, to: { opacity: "1", transform: "none" } },
         progress: { from: { width: "0" }, to: { width: "100%" } },
+        land: { from: { opacity: "0", transform: "translateY(80px)" }, to: { opacity: "1", transform: "none" } },
+        sway: { from: { transform: "translateX(-1.2%)" }, to: { transform: "translateX(1.2%)" } },
         float: { "0%,100%": { transform: "translateY(0)" }, "50%": { transform: "translateY(-6px)" } },
       },
       animation: {

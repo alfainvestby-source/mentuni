@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { CONTENT } from "../content";
 import Nav from "../components/Nav";
-import { Agenda, Audience, Details, Faq, Footer, Hero, Marquee, Method, Outcome, Plan, Problem, QuoteBand, Trainer } from "../components/Sections";
+import { Agenda, Audience, Details, Faq, FloatingCta, Footer, Hero, Marquee, Method, Outcome, Plan, Problem, Trainer } from "../components/Sections";
 import { LOCALE, type Lang } from "../lib/i18n";
 
 export default function Landing({ lang }: { lang: Lang }) {
@@ -20,15 +20,15 @@ export default function Landing({ lang }: { lang: Lang }) {
         <Problem c={c} />
         <Outcome c={c} />
         <Agenda c={c} />
-        <QuoteBand c={c} />
-        <Audience c={c} />
         <Method c={c} />
+        <Audience c={c} />
         <Plan c={c} />
         <Trainer c={c} />
         <Details c={c} lang={lang} />
         <Faq c={c} />
       </main>
       <Footer c={c} lang={lang} />
+      <FloatingCta c={c} />
     </div>
   );
 }

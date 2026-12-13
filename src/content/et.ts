@@ -12,6 +12,7 @@ export const et: Content = {
   },
   ui: {
     langLabel: "Keel",
+    bookShort: "Broneeri",
     menu: "Menüü",
     reserve: "Broneeri oma koht",
     seeAgenda: "Vaata päevakava",
@@ -72,6 +73,7 @@ export const et: Content = {
     sub: "Praktiline 4-tunnine töötuba tegevjuhtidele, grupis vaid 2–4 inimest. Võta kaasa sülearvuti ja oma päris töö. Lahkud nii, et Claude või ChatGPT on seadistatud ja sinu igapäevatöös kasutusel, ning sul on 30 päeva plaan, kuidas AI oma juhtkonda viia.",
     facts: ["4 tundi", "2–4 juhti grupis", "Tallinn, Helsingi või veebis", "eesti, soome või inglise keeles", "500 € + KM"],
   },
+  tickerLabel: "Töötad nende kallal",
   ticker: ["Nõukogu memo", "Investoriuuendus", "Postkasti kokkuvõte", "Hommikune ülevaade", "Koosolekuks valmistumine", "Konkurentide ülevaade", "Otsuste tugi", "Rollikirjeldus AI-le", "Iganädalane äri pulss", "30 päeva plaan"],
   problem: {
     h2: "Sinu ettevõttel on AI-strateegia. Aga sinul?",
@@ -91,6 +93,7 @@ export const et: Content = {
     eyebrow: "Tulemus",
     h2a: "Millega sa",
     h2b: "lahkud",
+    intro: "Kõik tehakse sinu enda dokumentide ja otsustega, nii et saad seda kasutada juba järgmisel hommikul.",
     items: [
       { title: "Sinu isiklik AI-töövahendite komplekt, seadistatud", text: "Assistent, otsing, koosolekumärkmed ja häälkäsklused sülearvutis ja telefonis, ühendatud sinu e-posti ja kalendriga.", chips: ["Assistent", "Otsing", "Koosolekumärkmed", "Hääl", "E-post + kalender"] },
       { title: "Sinu rollikirjeldus AI-le", text: "1–2-leheküljeline dokument, mis õpetab AI-le, kes sa oled, kuidas sa kirjutad ja millega su ettevõte tegeleb. See teeb iga vastuse esimesest päevast paremaks.", chips: ["Kes sa oled", "Kuidas sa kirjutad", "Millega ettevõte tegeleb"] },

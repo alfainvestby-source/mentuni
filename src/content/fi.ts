@@ -12,6 +12,7 @@ export const fi: Content = {
   },
   ui: {
     langLabel: "Kieli",
+    bookShort: "Varaa",
     menu: "Valikko",
     reserve: "Varaa paikkasi",
     seeAgenda: "Katso ohjelma",
@@ -72,6 +73,7 @@ export const fi: Content = {
     sub: "Käytännönläheinen 4 tunnin työpaja toimitusjohtajille, ryhmässä vain 2–4 henkeä. Ota mukaan kannettava ja oikeat työtehtäväsi. Lähdet niin, että Claude tai ChatGPT on käyttöönotettu osaksi arkeasi, ja sinulla on 30 päivän suunnitelma tekoälyn viemiseksi johtoryhmääsi.",
     facts: ["4 tuntia", "2–4 johtajaa ryhmässä", "Helsinki, Tallinna tai verkossa", "suomeksi, viroksi tai englanniksi", "500 € + ALV"],
   },
+  tickerLabel: "Työstät näitä",
   ticker: ["Hallitusmuistio", "Sijoittajapäivitys", "Sähköpostitiivistelmä", "Aamukatsaus", "Kokoukseen valmistautuminen", "Kilpailijakatsaus", "Päätöksenteon tuki", "Roolikuvaus tekoälylle", "Viikoittainen tilannekuva", "30 päivän suunnitelma"],
   problem: {
     h2: "Yritykselläsi on tekoälystrategia. Entä sinulla?",
@@ -91,6 +93,7 @@ export const fi: Content = {
     eyebrow: "Lopputulos",
     h2a: "Mitä saat",
     h2b: "mukaasi",
+    intro: "Kaikki rakentuu omille dokumenteillesi ja päätöksillesi, joten voit käyttää sitä jo seuraavana aamuna.",
     items: [
       { title: "Oma tekoälytyökalupakkisi, valmiiksi asetettuna", text: "Avustaja, haku, kokousmuistiinpanot ja puheohjaus kannettavalla ja puhelimella, yhdistettynä sähköpostiisi ja kalenteriisi.", chips: ["Avustaja", "Haku", "Kokousmuistiinpanot", "Puhe", "Sähköposti + kalenteri"] },
       { title: "Roolikuvauksesi tekoälylle", text: "1–2 sivun dokumentti, joka kertoo tekoälylle, kuka olet, miten kirjoitat ja mitä yrityksesi tekee. Se parantaa jokaista vastausta ensimmäisestä päivästä alkaen.", chips: ["Kuka olet", "Miten kirjoitat", "Mitä yrityksesi tekee"] },
