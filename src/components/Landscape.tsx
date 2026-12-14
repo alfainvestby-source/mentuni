@@ -125,7 +125,7 @@ export default function Landscape({ children, className = "" }: { children: Reac
             </radialGradient>
           </defs>
           <g style={{ animation: "sunrise 3s cubic-bezier(.25,.7,.25,1) .7s both" }}>
-            <g style={{ transform: "translateY(calc(var(--p, 0) * -60px))" }}>
+            <g style={{ transform: "translateY(calc(var(--p, 0) * -84px))" }}>
               <circle cx={SUN.x} cy={SUN.y} r={SUN.r * 1.5} fill="url(#mtGlow)" />
               <circle cx={SUN.x} cy={SUN.y} r={SUN.r} fill="url(#mtSun)" />
             </g>
