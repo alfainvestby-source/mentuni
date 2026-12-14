@@ -19,7 +19,7 @@ export function Hero({ c, lang }: { c: Content; lang: Lang }) {
       <Landscape className="flex min-h-[640px] justify-center rounded-3xl md:h-[calc(100vh-84px)] md:max-h-[820px]">
         <div className="relative z-10 mx-auto max-w-4xl px-6 pt-16 text-center md:pt-24">
           <h1 className={`${headingCls} text-[42px] text-ink sm:text-6xl md:text-[72px]`}>
-            {c.hero.h1a} <br className="hidden sm:block" />{c.hero.h1b}
+            {c.hero.h1a}{c.hero.h1b && <> <br className="hidden sm:block" />{c.hero.h1b}</>}
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-ink/85 md:text-[16px]">{c.hero.sub}</p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">

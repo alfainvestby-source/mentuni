@@ -50,7 +50,7 @@ for (const l of LANGS) {
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(c.seo.title)}</title>`)
     .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(c.seo.description)}" />`)
     .replace("<!--prerender-head-->", head(l))
-    .replace('<div id="root"></div>', `<div id="root"><noscript><h1>${esc(c.hero.h1a + " " + c.hero.h1b)}</h1><p>${esc(c.hero.sub)}</p></noscript></div>`);
+    .replace('<div id="root"></div>', `<div id="root"><noscript><h1>${esc((c.hero.h1a + " " + c.hero.h1b).trim())}</h1><p>${esc(c.hero.sub)}</p></noscript></div>`);
   const out = join(dist, pathFor(l), "index.html");
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, html);

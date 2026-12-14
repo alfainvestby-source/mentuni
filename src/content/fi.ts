@@ -4,10 +4,10 @@ import type { Content } from "./en";
 export const fi: Content = {
   lang: "fi" as Lang,
   seo: {
-    title: "Tekoälykoulutus toimitusjohtajille · AI-valmis johtaja | Mentuni",
-    description: "Käytännön 6 tunnin tekoälytyöpaja toimitusjohtajille ja perustajille, 2–4 johtajaa ryhmässä. Helsingissä tai verkossa. 500 € + ALV.",
-    ogTitle: "Useimmat johtajat hyväksyvät tekoälybudjetteja. Harva osaa näyttää, miten itse käyttää tekoälyä.",
-    ogDescription: "6 tuntia, kannettava auki, 2–4 johtajaa ryhmässä. Lähdet niin, että tekoäly on käyttöönotettu ja tekee töitä puolestasi.",
+    title: "Tekoälykoulutus toimitusjohtajille Helsingissä | Mentuni",
+    description: "Käytännön 6 tunnin tekoälykoulutus toimitusjohtajille, 2–4 johtajaa ryhmässä. Otat Clauden tai ChatGPT:n käyttöön ja saat 30 päivän suunnitelman. 500 € + ALV.",
+    ogTitle: "Tekoälykoulutus toimitusjohtajille | Mentuni",
+    ogDescription: "6 tuntia käytännön työtä, 2–4 johtajaa ryhmässä. Lähdet niin, että tekoäly on käytössä omassa arjessasi.",
     keywords: "tekoälykoulutus johdolle, tekoäly toimitusjohtaja, ChatGPT koulutus, Claude koulutus, tekoälytyöpaja Helsinki, tekoäly johtamisessa",
   },
   ui: {
@@ -68,19 +68,19 @@ export const fi: Content = {
   ],
   hero: {
     eyebrow: "Toimitusjohtajille ja perustajille · Helsinki · Tallinna · Verkossa",
-    h1a: "Tekoälykoulutus toimitusjohtajille.",
-    h1b: "Ala käyttää sitä itse.",
+    h1a: "Tekoälykoulutus toimitusjohtajille",
+    h1b: "",
     sub: "Käytännönläheinen 6 tunnin työpaja toimitusjohtajille, ryhmässä vain 2–4 henkeä. Ota mukaan kannettava ja oikeat työtehtäväsi. Lähdet niin, että Claude tai ChatGPT on käyttöönotettu osaksi arkeasi, ja sinulla on 30 päivän suunnitelma tekoälyn viemiseksi johtoryhmääsi.",
     facts: ["6 tuntia", "2–4 johtajaa ryhmässä", "Helsinki, Tallinna tai verkossa", "suomeksi, viroksi tai englanniksi", "500 € + ALV"],
   },
   tickerLabel: "Työstät näitä",
   ticker: ["Hallitusmuistio", "Sijoittajapäivitys", "Sähköpostitiivistelmä", "Aamukatsaus", "Kokoukseen valmistautuminen", "Kilpailijakatsaus", "Päätöksenteon tuki", "Roolikuvaus tekoälylle", "Viikoittainen tilannekuva", "30 päivän suunnitelma"],
   problem: {
-    h2: "Yritykselläsi on tekoälystrategia. Entä sinulla?",
+    h2: "Tiimisi katsoo, miten itse käytät tekoälyä",
     p: [
       "Olet hyväksynyt budjetin. Olet nähnyt pilotit. Mutta jos joku hallituksesta kysyisi: *”Näytä, miten käytit tekoälyä tänä aamuna”*, pystyisitkö?",
-      "Useimmat johtajat ovat jäljessä tekoälyssä henkilökohtaisesti, eivät heidän yrityksensä. Se on ongelma, koska tekoälyosaamista ei voi ulkoistaa IT:lle tai konsultille. Tiimisi katsoo, mitä teet, ei sitä, mitä kirjoitat muistioihin.",
-      "Hyvä uutinen: perusosaamisen saa haltuun tunneissa, ei kuukausissa.",
+      "Moni johtaja on tekoälyssä henkilökohtaisesti jäljessä, vaikka yritys etenee. Tekoälyosaamista ei voi ulkoistaa IT:lle tai konsultille, eikä muistio korvaa omaa käyttöä.",
+      "Toimivan perustason saa haltuun muutamassa tunnissa.",
     ],
     stats: [
       { label: "johtajaa huoneessa, lähempänä yksityisvalmennusta kuin koulutusta", value: "2–4", suffix: "" },
@@ -108,7 +108,7 @@ export const fi: Content = {
     intro: "Kun huoneessa on vain 2–4 johtajaa, tämä on lähempänä yksityisvalmennusta kuin koulutusta. Jokainen harjoitus tehdään omilla dokumenteillasi ja päätöksilläsi, ja otat käyttöön valitsemasi avustajan: **Clauden tai ChatGPT:n**.",
     breakNote: "2:30–3:15 Lounastauko",
     rows: [
-      { time: "0:00–0:30", title: "Johtajan ajattelutapa", text: "Viisi periaatetta tekoälyä käyttävälle johtajalle: oma työkalupakki, näytä älä kerro, hae vipuvaikutusta äläkä minuutteja, tekeminen edellä, vapauta muut odottamasta.", chips: ["Oma työkalupakki", "Näytä, älä kerro", "Tekeminen edellä"] },
+      { time: "0:00–0:30", title: "Johtajan ajattelutapa", text: "Viisi periaatetta tekoälyä käyttävälle johtajalle: oma työkalupakki, näytä tiimillesi, hae vipuvaikutusta, tekeminen edellä, vapauta muut odottamasta.", chips: ["Oma työkalupakki", "Näytä tiimillesi", "Tekeminen edellä"] },
       { time: "0:30–1:30", title: "Käyttöönottosprintti", text: "Asetat avustajan, omat ohjeet ja puhelimen aloitusnäytön. Kirjoitat roolikuvauksesi tekoälylle paikan päällä.", chips: ["Avustaja asetettu", "Puhelimen aloitusnäyttö", "Roolikuvaus valmis"] },
       { time: "1:30–2:30", title: "Ajattele → Jalosta → Varmista", text: "Yksinkertainen menetelmä tekoälyn käyttämiseen ajattelukumppanina ilman, että ulkoistat harkintasi. Harjoittelet omalla hallitusmuistiollasi tai sijoittajapäivityksellä.", chips: ["Ajattele", "Jalosta", "Varmista"] },
       { time: "3:15–4:30", title: "Toimitusjohtajan käyttötapaukset", text: "Päätöksenteon tuki ja skenaariot, kokousmuistiinpanot ja sovittujen asioiden seuranta, kilpailijakatsaukset, viikoittainen liiketoiminnan tilannekuva.", chips: ["Päätöksenteon tuki", "Asioiden seuranta", "Kilpailijakatsaus"] },
@@ -117,9 +117,9 @@ export const fi: Content = {
     ],
   },
   quote: {
-    text: "Tekoäly terävöittää harkintaasi.",
-    muted: "Se ei korvaa sitä.",
-    sub: "Jokainen harjoitus alkaa omasta ajattelustasi ja päättyy sinun päätökseesi. Sinä olet tekijä.",
+    text: "Tekoäly on ajattelukumppanisi.",
+    muted: "Päätöksen teet sinä.",
+    sub: "Jokainen harjoitus alkaa omasta ajattelustasi ja päättyy sinun päätökseesi.",
   },
   audience: {
     eyebrow: "Kenelle",
@@ -129,7 +129,7 @@ export const fi: Content = {
     yes: [
       "Olet noin 10–500 hengen yrityksen toimitusjohtaja, perustaja tai johtaja.",
       "Käytät tekoälyä satunnaisesti tai et lainkaan ja tiedät, että sinun pitäisi olla pidemmällä.",
-      "Haluat johtaa tekoälyn käyttöönottoa omalla esimerkilläsi, et muistioilla.",
+      "Haluat johtaa tekoälyn käyttöönottoa omalla esimerkilläsi.",
     ],
     noTitle: "Tämä ei ole sinulle, jos:",
     no: ["Etsit teknistä tai ohjelmointikurssia.", "Haluat luennon tekoälytrendeistä. Tämä on käytännön työpaja."],
@@ -165,12 +165,12 @@ export const fi: Content = {
     h2b: "kouluttaa",
     name: "Janno Viiding",
     role: "Tuotekehittäjä ja perustaja",
-    bio: "Janno rakentaa tuotteita ja yrityksiä ja käyttää siihen tekoälyä joka päivä. Hän ei opeta tekoälyä kalvoilta. Hän näyttää, millä asetuksilla tekee omaa työtään, ja auttaa sinua rakentamaan omasi.",
+    bio: "Janno rakentaa tuotteita ja yrityksiä ja käyttää siihen tekoälyä joka päivä. Työpajassa hän näyttää asetukset, joilla tekee omaa työtään, ja auttaa sinua rakentamaan omasi.",
   },
   details: {
     eyebrow: "Käytännön tiedot",
-    h2a: "Kaikki, mitä",
-    h2b: "tarvitset tietää",
+    h2a: "Toteutus, kieli",
+    h2b: "ja hinta",
     rows: [
       ["Ryhmän koko", "2–4 johtajaa"],
       ["Toteutus", "Paikan päällä Helsingissä tai Tallinnassa tai suorana verkossa (videopuhelu, näytön jakaminen, sama käytännönläheinen muoto)"],
@@ -205,8 +205,8 @@ export const fi: Content = {
     ],
   },
   final: {
-    h2a: "Kuuden tunnin päästä voit olla johtaja,",
-    h2b: "joka näyttää eikä vain kerro.",
+    h2a: "Kuudessa tunnissa tekoäly toimii",
+    h2b: "omassa arjessasi.",
     cta: "Varaa paikkasi: 500 € + ALV",
     privateText: "Haluatko yksityisen työpajan johtoryhmällesi?",
     privateCta: "Kysy yksityistä ryhmää",

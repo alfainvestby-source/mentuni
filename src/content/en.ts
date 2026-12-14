@@ -3,11 +3,11 @@ import type { Lang } from "../lib/i18n";
 export const en = {
   lang: "en" as Lang,
   seo: {
-    title: "AI Workshop for CEOs · Tallinn, Helsinki & Online | Mentuni",
+    title: "AI Training for CEOs in Tallinn, Helsinki and Online | Mentuni",
     description:
-      "Hands-on 6-hour AI workshop for CEOs and founders, 2–4 per group. Set up Claude or ChatGPT, get 3 working use cases and a 30-day plan. €500 + VAT.",
-    ogTitle: "Most CEOs approve AI budgets. Few can show how they use AI.",
-    ogDescription: "6 hours, laptop open, 2–4 CEOs per group. Walk out with AI set up and working for you.",
+      "Hands-on 6-hour AI training for CEOs and founders in groups of 2–4. Set up Claude or ChatGPT, build 3 working use cases and a 30-day plan. €500 + VAT.",
+    ogTitle: "AI training for CEOs | Mentuni",
+    ogDescription: "6 hours hands-on, 2–4 CEOs per group. You leave with AI set up and working in your daily routine.",
     keywords: "AI workshop for CEOs, AI training for executives, ChatGPT for CEOs, Claude for executives, AI for founders Tallinn, AI leadership Helsinki",
   },
   ui: {
@@ -68,19 +68,19 @@ export const en = {
   ],
   hero: {
     eyebrow: "For CEOs and founders · Tallinn · Helsinki · Online",
-    h1a: "AI training for CEOs.",
-    h1b: "Start using it yourself.",
-    sub: "A hands-on 6-hour workshop for CEOs, in groups of just 2–4. Bring your laptop and your real work. Leave with Claude or ChatGPT set up and running in your daily routine, and a 30-day plan to bring it into your leadership team.",
+    h1a: "AI training for CEOs",
+    h1b: "",
+    sub: "A hands-on 6-hour workshop for CEOs, in groups of just 2–4. Bring your laptop and your real work. You leave with Claude or ChatGPT set up in your daily routine and a 30-day plan for bringing AI to your leadership team.",
     facts: ["6 hours", "2–4 CEOs per group", "Tallinn, Helsinki or online", "Estonian, Finnish or English", "€500 + VAT"],
   },
   tickerLabel: "You'll work on",
   ticker: ["Board memo", "Investor update", "Inbox digest", "Morning briefing", "Meeting prep", "Competitor brief", "Decision support", "Role Context Document", "Weekly business pulse", "30-day plan"],
   problem: {
-    h2: "Your company has an AI strategy. Do you?",
+    h2: "Your team watches how you use AI",
     p: [
       "You've approved the budget. You've seen the pilots. But if someone on your board asked *\"Show me how you used AI this morning,\"* could you?",
-      "Most executives are behind on AI personally, not their companies. That's a problem, because AI fluency can't be outsourced to IT or a consultant. Your team watches what you do, not what you write in memos.",
-      "The good news: baseline competence takes hours, not months.",
+      "Many executives are behind on AI personally, even when their company is moving ahead. AI skills can't be outsourced to IT or a consultant, and a memo is no substitute for using it yourself.",
+      "A working baseline takes a few hours.",
     ],
     stats: [
       { label: "CEOs in the room, closer to private coaching than a class", value: "2–4", suffix: "" },
@@ -108,7 +108,7 @@ export const en = {
     intro: "With only 2–4 CEOs in the room, this is closer to private coaching than a class. Every exercise uses your own documents and decisions, and you set up the assistant you choose: **Claude or ChatGPT**.",
     breakNote: "2:30–3:15 Lunch break",
     rows: [
-      { time: "0:00–0:30", title: "The executive mindset", text: "Five principles for leaders using AI: own your stack, show don't tell, optimise for leverage not minutes, bias to doing, unblock others.", chips: ["Own your stack", "Show, don't tell", "Bias to doing"] },
+      { time: "0:00–0:30", title: "The executive mindset", text: "Five principles for leaders using AI: own your stack, show your team, aim for leverage, bias to doing, unblock others.", chips: ["Own your stack", "Show your team", "Bias to doing"] },
       { time: "0:30–1:30", title: "Setup sprint", text: "Configure your assistant, custom instructions and phone home screen. Write your Role Context Document live.", chips: ["Assistant set up", "Phone home screen", "Role document drafted"] },
       { time: "1:30–2:30", title: "Think → Refine → Validate", text: "A simple method for using AI as a thought partner without outsourcing your judgment. Practice on your own board memo or investor update.", chips: ["Think", "Refine", "Validate"] },
       { time: "3:15–4:30", title: "CEO use cases", text: "Decision support and scenarios, meeting notes and follow-through, competitor briefings, weekly business pulse.", chips: ["Decision support", "Meeting follow-through", "Competitor brief"] },
@@ -117,9 +117,9 @@ export const en = {
     ],
   },
   quote: {
-    text: "AI sharpens your judgment.",
-    muted: "It doesn't replace it.",
-    sub: "Every exercise starts with your own thinking and ends with your decision. You stay the author.",
+    text: "AI is your thought partner.",
+    muted: "You make the call.",
+    sub: "Every exercise starts with your own thinking and ends with your decision.",
   },
   audience: {
     eyebrow: "Who it's for",
@@ -129,7 +129,7 @@ export const en = {
     yes: [
       "You're a CEO, founder or managing director of a company with roughly 10–500 people.",
       "You use AI occasionally, or not at all, and know you should be further ahead.",
-      "You want to lead AI adoption by example, not by memo.",
+      "You want to lead AI adoption by example.",
     ],
     noTitle: "This is not for you if:",
     no: ["You're looking for a technical or coding course.", "You want a lecture on AI trends. This is a hands-on workshop."],
@@ -165,13 +165,13 @@ export const en = {
     h2b: "teaching",
     name: "Janno Viiding",
     role: "Product builder and founder",
-    bio: "Janno builds products and companies, and uses AI every day to do it. He doesn't teach AI from slides. He shows you the setup he runs his own work on, then helps you build yours.",
+    bio: "Janno builds products and companies, and uses AI every day to do it. In the workshop he shows the setup he runs his own work on, then helps you build yours.",
     // TODO(owner): add 1-2 lines on companies built, a quote, LinkedIn URL and photo.
   },
   details: {
     eyebrow: "Practical details",
-    h2a: "Everything you",
-    h2b: "need to know",
+    h2a: "Format, language",
+    h2b: "and price",
     rows: [
       ["Group size", "2–4 CEOs"],
       ["Format", "In person in Tallinn or Helsinki, or live online (video call, screen sharing, same hands-on format)"],
@@ -206,8 +206,8 @@ export const en = {
     ],
   },
   final: {
-    h2a: "Six hours from now, you could be the CEO",
-    h2b: "who shows, not tells.",
+    h2a: "Six hours to get AI working",
+    h2b: "in your own day-to-day.",
     cta: "Reserve your seat: €500 + VAT",
     privateText: "Prefer a private session for your leadership team?",
     privateCta: "Ask for a private group",
