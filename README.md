@@ -24,8 +24,11 @@ scripts/deploy-vps.sh
 | Workshop dates and seats | `SESSIONS` in `src/lib/config.ts` (empty = "dates announced soon" + waitlist) |
 | Contact address | `CONTACT_EMAIL` in `src/lib/config.ts` |
 | Sections | `src/components/Sections.tsx`, page order in `src/pages/Landing.tsx` |
-| Per-language SEO, hreflang, JSON-LD, sitemap | `scripts/prerender.ts` |
+| Per-language SEO, hreflang, JSON-LD, sitemap, share-card meta tags | `scripts/prerender.ts` |
+| Social share images (`public/og/{et,fi,en}.jpg` and `privacy-*.jpg`, 1200x630) and icons (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `icon-512.png`) | made by `scripts/og.tsx`, committed in `public/` |
 | nginx and Traefik | `deploy/` |
+
+The share images and icons are generated, not built on deploy. After changing the hero headline, the facts chips, the privacy page title, the logo or the mountain scene, run `npx tsx scripts/og.tsx` (needs Playwright with Chromium and the Inter font on your machine) and commit the new files in `public/`. Test a link preview with the Facebook Sharing Debugger or LinkedIn Post Inspector; both cache an image by URL, so re-scrape after changing one.
 
 URLs: `/en/ai-workshop-for-ceos`, `/et/tehisintellekti-koolitus-juhtidele`, `/fi/tekoalykoulutus-toimitusjohtajille`.
 `/` redirects by browser language, default English.
