@@ -360,7 +360,7 @@ export function Details({ c, lang }: { c: Content; lang: Lang }) {
             </dl>
             <div className="mt-6 rounded-2xl bg-dark p-6 text-white">
               <div className="text-[12px] uppercase tracking-wide text-white/50">{d.priceLabel}</div>
-              <div className={`${headingCls} mt-2 text-6xl`}>{d.price} <span className="text-2xl text-white/50">{d.priceNote}</span></div>
+              <div className={`${headingCls} mt-2 text-6xl`}>{d.price}</div>
                             <div className="mt-5 flex items-start gap-2 rounded-lg bg-white/5 p-3 text-[13px] text-white/80 ring-1 ring-white/10"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent" />{d.guarantee}</div>
             </div>
           </div>

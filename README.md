@@ -41,4 +41,3 @@ Booking and checklist forms post JSON to `VITE_FORM_ENDPOINT` when it is set at 
 - Testimonials and participant logos after the pilot groups. The section is left out until they exist.
 - Terms of sale page (cancellation and transfer policy). The privacy policy exists in all three languages (`src/content/privacy.ts`); the company is `COMPANY` in `src/lib/config.ts`. Add the registry code there. Cookie consent is not needed while the site sets no cookies and has no analytics. If analytics, a booking widget or card payments are added, update the policy first.
 - Native review of the Estonian and Finnish copy before launch.
-- VAT rules for online sessions sold to Finnish companies (PRD Q4).

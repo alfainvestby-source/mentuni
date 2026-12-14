@@ -5,7 +5,7 @@ export const en = {
   seo: {
     title: "AI Training for CEOs in Tallinn, Helsinki and Online | Mentuni",
     description:
-      "Hands-on 6-hour AI training for CEOs and founders in groups of 2–4. Set up Claude or ChatGPT, build 3 working use cases and a 30-day plan. €500 + VAT.",
+      "Hands-on 6-hour AI training for CEOs and founders in groups of 2–4. Set up Claude or ChatGPT, build 3 working use cases and a 30-day plan. €500.",
     ogTitle: "AI training for CEOs | Mentuni",
     ogDescription: "6 hours hands-on, 2–4 CEOs per group. You leave with AI set up and working in your daily routine.",
     keywords: "AI workshop for CEOs, AI training for executives, ChatGPT for CEOs, Claude for executives, AI for founders Tallinn, AI leadership Helsinki",
@@ -71,7 +71,7 @@ export const en = {
     h1a: "AI training for CEOs",
     h1b: "",
     sub: "A hands-on 6-hour workshop for CEOs, in groups of just 2–4. Bring your laptop and your real work. You leave with Claude or ChatGPT set up in your daily routine and a 30-day plan for bringing AI to your leadership team.",
-    facts: ["6 hours", "2–4 CEOs per group", "Tallinn, Helsinki or online", "Estonian, Finnish or English", "€500 + VAT"],
+    facts: ["6 hours", "2–4 CEOs per group", "Tallinn, Helsinki or online", "Estonian, Finnish or English", "€500"],
   },
   tickerLabel: "You'll work on",
   ticker: ["Board memo", "Investor update", "Inbox digest", "Morning briefing", "Meeting prep", "Competitor brief", "Decision support", "Role Context Document", "Weekly business pulse", "30-day plan"],
@@ -183,8 +183,7 @@ export const en = {
     ] as [string, string][],
     priceLabel: "Price per person",
     price: "€500",
-    priceNote: "+ VAT",
-    cta: "Reserve your seat for €500 + VAT",
+    cta: "Reserve your seat for €500",
     guarantee: "If you don't leave with AI set up and one use case working, we'll refund you in full.",
     bookTitle: "Book your group",
   },
@@ -208,7 +207,7 @@ export const en = {
   final: {
     h2a: "Six hours to get AI working",
     h2b: "in your own day-to-day.",
-    cta: "Reserve your seat: €500 + VAT",
+    cta: "Reserve your seat: €500",
     privateText: "Prefer a private session for your leadership team?",
     privateCta: "Ask for a private group",
     leadTitle: "Not ready yet?",
