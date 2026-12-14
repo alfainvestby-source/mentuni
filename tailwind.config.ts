@@ -10,6 +10,8 @@ export default {
       colors: {
         primary: { DEFAULT: c("primary"), 2: c("primary-2") },
         accent: c("accent"),
+        coral: c("coral"),
+        lilac: c("lilac"),
         ink: c("ink"),
         dark: { DEFAULT: c("dark"), 2: c("dark-2") },
         mist: c("mist"),

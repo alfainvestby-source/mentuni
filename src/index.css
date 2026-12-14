@@ -4,15 +4,17 @@
 
 :root {
   /* Mentuni brand, RGB channels. Change here to re-brand the whole page. */
-  --primary: 59 59 240;     /* electric indigo */
-  --primary-2: 92 92 246;
-  --accent: 251 191 36;     /* amber */
-  --ink: 17 17 19;
-  --dark: 17 17 19;
-  --dark-2: 31 31 35;
-  --mist: 246 244 238;      /* cream */
-  --paper: 239 234 223;     /* torn-paper beige */
-  --muted: 112 112 120;
+  --primary: 63 105 143;    /* dusty blue */
+  --primary-2: 86 130 168;
+  --accent: 244 176 74;     /* sun amber */
+  --coral: 229 139 120;     /* rose, third logo colour */
+  --lilac: 154 157 194;     /* slate lavender */
+  --ink: 31 36 51;
+  --dark: 31 36 51;
+  --dark-2: 45 51 70;
+  --mist: 247 242 240;      /* warm cream */
+  --paper: 240 229 225;     /* torn-paper blush */
+  --muted: 112 116 132;
 }
 
 html { scroll-behavior: smooth; }

@@ -47,9 +47,9 @@ export function Logo({ light, className = "h-6" }: { light?: boolean; className?
   return (
     <span className={`inline-flex items-center gap-2 font-semibold tracking-[-0.04em] ${light ? "text-white" : "text-ink"}`}>
       <svg viewBox="108 123 772 312" className={className} aria-hidden>
-        <path d="M111 278L264 127V280L111 430Z" fill="#10a56b" />
-        <path d="M264 280L417 126H571V280L417 432H264Z" fill="#f7c61a" />
-        <path d="M571 280L724 126H877V432H571Z" fill="#f28c5e" />
+        <path d="M111 278L264 127V280L111 430Z" fill="#4f7a9e" />
+        <path d="M264 280L417 126H571V280L417 432H264Z" fill="#f4b04a" />
+        <path d="M571 280L724 126H877V432H571Z" fill="#e58b78" />
       </svg>
       <span className="text-[21px] leading-none">mentuni</span>
     </span>
@@ -112,7 +112,7 @@ export function PaperBall({ className = "" }: { className?: string }) {
     <svg viewBox="0 0 200 200" className={className} aria-hidden>
       {tri.map((t, i) => {
         const l = Math.round(58 + r() * 40);
-        return <polygon key={i} points={t.map((p) => p.map((n) => n.toFixed(1)).join(",")).join(" ")} fill={`hsl(240 6% ${l}%)`} stroke={`hsl(240 6% ${l}%)`} strokeWidth=".6" />;
+        return <polygon key={i} points={t.map((p) => p.map((n) => n.toFixed(1)).join(",")).join(" ")} fill={`hsl(12 10% ${l}%)`} stroke={`hsl(12 10% ${l}%)`} strokeWidth=".6" />;
       })}
     </svg>
   );

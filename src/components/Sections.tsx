@@ -16,12 +16,12 @@ import { Btn, Eyebrow, headingCls, Kicker, Logo, PaperBall, Reveal, Rich, TORN_B
 export function Hero({ c, lang }: { c: Content; lang: Lang }) {
   return (
     <section id="top" className="px-3 pt-[60px] md:px-6">
-      <Landscape className="flex min-h-[640px] justify-center rounded-3xl md:h-[calc(100vh-84px)] md:max-h-[820px]">
-        <div className="relative z-10 mx-auto max-w-4xl px-6 pt-16 text-center md:pt-24">
+      <Landscape className="flex min-h-[720px] justify-center rounded-3xl md:h-[calc(100vh-84px)] md:max-h-[820px]">
+        <div className="relative z-10 mx-auto max-w-4xl px-6 pt-14 text-center md:pt-16">
           <h1 className={`${headingCls} text-[42px] text-ink sm:text-6xl md:text-[72px]`}>
             {c.hero.h1a}{c.hero.h1b && <> <br className="hidden sm:block" />{c.hero.h1b}</>}
           </h1>
-          <p className="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-ink/85 md:text-[16px]">{c.hero.sub}</p>
+          <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-relaxed text-ink/85 md:text-[16px]">{c.hero.sub}</p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <Btn href="#book" variant="dark">{c.ui.reserve} <ArrowRight className="h-4 w-4" /></Btn>
             <a href="#agenda" className="rounded-full px-4 py-2.5 text-[13px] font-medium text-ink/80 transition hover:bg-white/40">{c.ui.seeAgenda} ↓</a>
@@ -87,7 +87,7 @@ export function Outcome({ c }: { c: Content }) {
                 key={it.title}
                 onClick={() => { setActive(i); setTick((t) => t + 1); }}
                 aria-expanded={on}
-                className={`relative w-full overflow-hidden rounded-xl text-left transition-all duration-500 ${on ? "bg-primary text-white shadow-[0_14px_40px_rgba(59,59,240,.28)]" : "bg-white/70 text-ink ring-1 ring-black/[.05] hover:bg-white"}`}
+                className={`relative w-full overflow-hidden rounded-xl text-left transition-all duration-500 ${on ? "bg-primary text-white shadow-[0_14px_40px_rgba(63,105,143,.3)]" : "bg-white/70 text-ink ring-1 ring-black/[.05] hover:bg-white"}`}
               >
                 <div className="flex items-center gap-3 px-4 py-3.5">
                   <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${on ? "bg-white/15" : "bg-mist"}`}><Icon className={`h-4 w-4 ${on ? "text-white" : "text-ink/55"}`} /></span>
@@ -116,12 +116,12 @@ export function Outcome({ c }: { c: Content }) {
 export function Problem({ c }: { c: Content }) {
   return (
     <section className="relative overflow-hidden">
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-80 opacity-70 blur-3xl" style={{ background: "radial-gradient(40% 70% at 20% 0%, rgba(183,155,227,.55), transparent 70%), radial-gradient(40% 70% at 80% 0%, rgba(247,198,26,.4), transparent 70%), radial-gradient(40% 70% at 50% 0%, rgba(239,159,198,.45), transparent 70%)" }} />
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-80 opacity-70 blur-3xl" style={{ background: "radial-gradient(40% 70% at 20% 0%, rgba(154,157,194,.5), transparent 70%), radial-gradient(40% 70% at 80% 0%, rgba(244,176,74,.35), transparent 70%), radial-gradient(40% 70% at 50% 0%, rgba(229,139,120,.35), transparent 70%)" }} />
       <div className="relative mx-auto max-w-3xl px-5 pt-24 text-center md:pt-32">
         <Reveal>
           <h2 className={`${headingCls} text-4xl text-ink md:text-[52px]`}>{c.problem.h2}</h2>
           {c.problem.p.map((p, i) => (
-            <p key={i} className={`mx-auto mt-5 max-w-xl text-[15px] leading-relaxed ${i === 2 ? "font-medium text-ink" : "text-ink/65"}`}><Rich text={p} /></p>
+            <p key={i} className={`mx-auto mt-4 max-w-2xl text-[15px] leading-relaxed ${i === 2 ? "font-medium text-ink" : "text-ink/65"}`}><Rich text={p} /></p>
           ))}
         </Reveal>
       </div>
@@ -200,7 +200,7 @@ export function Method({ c }: { c: Content }) {
       <Reveal>
         <Kicker>{m.eyebrow}</Kicker>
         <h2 className={`${headingCls} text-4xl text-ink md:text-[52px]`}>{m.h2a} <span className="text-primary">{m.h2b}</span></h2>
-        <p className="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-ink/65">{c.quote.text} {c.quote.muted} {c.quote.sub}</p>
+        <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-relaxed text-ink/65">{c.quote.text} {c.quote.muted} {c.quote.sub}</p>
       </Reveal>
       <div className="mx-auto mt-14 flex max-w-4xl flex-col items-center gap-10 md:flex-row md:items-start md:justify-between md:gap-4">
         {m.steps.map((s, i) => (

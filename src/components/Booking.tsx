@@ -95,7 +95,7 @@ export default function Booking({ c, lang }: { c: Content; lang: Lang }) {
         <label className="block sm:col-span-2"><span className="mb-1 block text-[12px] text-muted">{f.focus}</span><textarea name="focus" rows={2} className={field} /></label>
       </div>
       <label className="flex items-start gap-2 text-[13px] text-ink/75">
-        <input type="checkbox" name="privateGroup" value="yes" className="mt-0.5 h-4 w-4 accent-[rgb(79,70,229)]" /> {f.privateGroup}
+        <input type="checkbox" name="privateGroup" value="yes" className="mt-0.5 h-4 w-4 accent-primary" /> {f.privateGroup}
       </label>
       <p className="text-[12px] text-muted">{f.privacyNote} <a href={privacyPathFor(lang)} className="underline underline-offset-2 hover:text-ink">{f.privacyLink}</a></p>
       {state === "error" && <p role="alert" className="text-[13px] text-red-600">{msg}</p>}
