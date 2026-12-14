@@ -16,7 +16,7 @@ import { Btn, Eyebrow, headingCls, Kicker, Logo, PaperBall, Reveal, Rich, TORN_B
 export function Hero({ c, lang }: { c: Content; lang: Lang }) {
   return (
     <section id="top" className="px-3 pt-[60px] md:px-6">
-      <Landscape className="flex min-h-[720px] justify-center rounded-3xl md:h-[calc(100vh-84px)] md:max-h-[820px]">
+      <Landscape className="mx-auto flex min-h-[840px] max-w-[1760px] justify-center rounded-3xl md:h-[calc(100vh-84px)] md:min-h-[740px] md:max-h-[820px]">
         <div className="relative z-10 mx-auto max-w-4xl px-6 pt-14 text-center md:pt-16">
           <h1 className={`${headingCls} text-[42px] text-ink sm:text-6xl md:text-[72px]`}>
             {c.hero.h1a}{c.hero.h1b && <> <br className="hidden sm:block" />{c.hero.h1b}</>}

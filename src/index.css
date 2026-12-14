@@ -26,5 +26,7 @@ body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe U
 }
 
 @keyframes land { from { opacity: 0; transform: translateY(80px); } to { opacity: 1; transform: none; } }
+@keyframes sunrise { from { transform: translateY(125px); } to { transform: none; } }
+@keyframes landrise { from { transform: translateY(70px); } to { transform: none; } }
 @keyframes sway { from { transform: translateX(-1.2%); } to { transform: translateX(1.2%); } }
 @keyframes progress { from { width: 0; } to { width: 100%; } }
