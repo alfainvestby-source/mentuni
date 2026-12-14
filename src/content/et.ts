@@ -5,9 +5,9 @@ export const et: Content = {
   lang: "et" as Lang,
   seo: {
     title: "Tehisintellekti koolitus juhtidele · AI-valmis juht | Mentuni",
-    description: "Praktiline 4-tunnine AI-töötuba tegevjuhtidele ja asutajatele, 2–4 juhti grupis. Tallinnas või veebis. Lahkud seadistatud AI ja 30 päeva plaaniga. 500 € + KM.",
+    description: "Praktiline 6-tunnine AI-töötuba tegevjuhtidele ja asutajatele, 2–4 juhti grupis. Tallinnas või veebis. Lahkud seadistatud AI ja 30 päeva plaaniga. 500 € + KM.",
     ogTitle: "Enamik juhte kinnitab AI-eelarveid. Vähesed oskavad näidata, kuidas nad ise AI-d kasutavad.",
-    ogDescription: "4 tundi, sülearvuti lahti, 2–4 juhti grupis. Lahkud nii, et AI on seadistatud ja töötab sinu heaks.",
+    ogDescription: "6 tundi, sülearvuti lahti, 2–4 juhti grupis. Lahkud nii, et AI on seadistatud ja töötab sinu heaks.",
     keywords: "AI koolitus juhtidele, tehisintellekti koolitus, ChatGPT koolitus, Claude koolitus, AI töötuba Tallinn, tehisintellekt tegevjuhile",
   },
   ui: {
@@ -68,10 +68,10 @@ export const et: Content = {
   ],
   hero: {
     eyebrow: "Tegevjuhtidele ja asutajatele · Tallinn · Helsingi · Veebis",
-    h1a: "Ära delegeeri AI-d.",
+    h1a: "AI koolitus ettevõtte juhile.",
     h1b: "Hakka seda ise kasutama.",
-    sub: "Praktiline 4-tunnine töötuba tegevjuhtidele, grupis vaid 2–4 inimest. Võta kaasa sülearvuti ja oma päris töö. Lahkud nii, et Claude või ChatGPT on seadistatud ja sinu igapäevatöös kasutusel, ning sul on 30 päeva plaan, kuidas AI oma juhtkonda viia.",
-    facts: ["4 tundi", "2–4 juhti grupis", "Tallinn, Helsingi või veebis", "eesti, soome või inglise keeles", "500 € + KM"],
+    sub: "Praktiline 6-tunnine töötuba tegevjuhtidele, grupis vaid 2–4 inimest. Võta kaasa sülearvuti ja oma päris töö. Lahkud nii, et Claude või ChatGPT on seadistatud ja sinu igapäevatöös kasutusel, ning sul on 30 päeva plaan, kuidas AI oma juhtkonda viia.",
+    facts: ["6 tundi", "2–4 juhti grupis", "Tallinn, Helsingi või veebis", "eesti, soome või inglise keeles", "500 € + KM"],
   },
   tickerLabel: "Töötad nende kallal",
   ticker: ["Nõukogu memo", "Investoriuuendus", "Postkasti kokkuvõte", "Hommikune ülevaade", "Koosolekuks valmistumine", "Konkurentide ülevaade", "Otsuste tugi", "Rollikirjeldus AI-le", "Iganädalane äri pulss", "30 päeva plaan"],
@@ -84,9 +84,8 @@ export const et: Content = {
     ],
     stats: [
       { label: "juhti ruumis, pigem privaatne coaching kui koolitus", value: "2–4", suffix: "" },
-      { label: "Praktiline, sülearvuti lahti, ilma teooriaslaidideta", value: "4", suffix: " tundi" },
+      { label: "Praktiline, sülearvuti lahti, teooriaslaide minimaalselt", value: "6", suffix: " tundi" },
       { label: "töötavat kasutusjuhtu sinu enda materjalil", value: "3", suffix: "" },
-      { label: "Plaan, kuni AI on harjumus sulle ja su meeskonnale", value: "30", suffix: " päeva" },
     ],
   },
   outcome: {
@@ -104,17 +103,17 @@ export const et: Content = {
   },
   agenda: {
     eyebrow: "Päevakava",
-    h2a: "4 tundi.",
-    h2b: "Sülearvuti lahti. Ilma teooriaslaidideta.",
+    h2a: "6 tundi.",
+    h2b: "Sülearvuti lahti. Teooriaslaide minimaalselt.",
     intro: "Kui ruumis on vaid 2–4 juhti, on see pigem privaatne coaching kui koolitus. Iga harjutus tehakse sinu enda dokumentide ja otsustega ning sa seadistad endale valitud assistendi: **Claude'i või ChatGPT**.",
-    breakNote: "2:00–2:15 Paus",
+    breakNote: "2:30–3:15 Lõunapaus",
     rows: [
       { time: "0:00–0:30", title: "Juhi mõtteviis", text: "Viis põhimõtet AI-d kasutavale juhile: oma isiklik AI-komplekt, näita, ära räägi, otsi võimendust, mitte minuteid, eelista tegutsemist, vabasta teisi ootamisest.", chips: ["Oma komplekt", "Näita, ära räägi", "Tegutse"] },
-      { time: "0:30–1:15", title: "Seadistamise sprint", text: "Seadistad assistendi, isiklikud juhised ja telefoni avaekraani. Kirjutad kohapeal oma rollikirjelduse AI-le.", chips: ["Assistent seadistatud", "Telefoni avaekraan", "Rollikirjeldus valmis"] },
-      { time: "1:15–2:00", title: "Mõtle → Täienda → Kontrolli", text: "Lihtne meetod AI kasutamiseks mõttepartnerina, ilma et annaksid oma otsustusvõime käest. Harjutad oma nõukogu memo või investoriuuenduse peal.", chips: ["Mõtle", "Täienda", "Kontrolli"] },
-      { time: "2:15–3:00", title: "Juhi kasutusjuhud", text: "Otsuste tugi ja stsenaariumid, koosolekumärkmed ja kokkulepete jälgimine, konkurentide ülevaated, iganädalane äri pulss.", chips: ["Otsuste tugi", "Kokkulepete jälgimine", "Konkurentide ülevaade"] },
-      { time: "3:00–3:30", title: "Automatiseeringud, mis töötavad ilma sinuta", text: "Ehitad ühe: postkasti kokkuvõte, hommikune ülevaade või koosolekuks valmistumise pakett.", chips: ["Postkasti kokkuvõte", "Hommikune ülevaade", "Automatiseering töötab"] },
-      { time: "3:30–4:00", title: "Organisatsiooni juhtimine", text: "Viis küsimust, mida oma juhtkonnale esitada, turvapiirid (andmed, turvalisus, otsustusvõime) ja sinu 30 päeva plaan.", chips: ["5 küsimust juhtkonnale", "Turvapiirid", "30 päeva plaan"] },
+      { time: "0:30–1:30", title: "Seadistamise sprint", text: "Seadistad assistendi, isiklikud juhised ja telefoni avaekraani. Kirjutad kohapeal oma rollikirjelduse AI-le.", chips: ["Assistent seadistatud", "Telefoni avaekraan", "Rollikirjeldus valmis"] },
+      { time: "1:30–2:30", title: "Mõtle → Täienda → Kontrolli", text: "Lihtne meetod AI kasutamiseks mõttepartnerina, ilma et annaksid oma otsustusvõime käest. Harjutad oma nõukogu memo või investoriuuenduse peal.", chips: ["Mõtle", "Täienda", "Kontrolli"] },
+      { time: "3:15–4:30", title: "Juhi kasutusjuhud", text: "Otsuste tugi ja stsenaariumid, koosolekumärkmed ja kokkulepete jälgimine, konkurentide ülevaated, iganädalane äri pulss.", chips: ["Otsuste tugi", "Kokkulepete jälgimine", "Konkurentide ülevaade"] },
+      { time: "4:30–5:15", title: "Automatiseeringud, mis töötavad ilma sinuta", text: "Ehitad ühe: postkasti kokkuvõte, hommikune ülevaade või koosolekuks valmistumise pakett.", chips: ["Postkasti kokkuvõte", "Hommikune ülevaade", "Automatiseering töötab"] },
+      { time: "5:15–6:00", title: "Organisatsiooni juhtimine", text: "Viis küsimust, mida oma juhtkonnale esitada, turvapiirid (andmed, turvalisus, otsustusvõime) ja sinu 30 päeva plaan.", chips: ["5 küsimust juhtkonnale", "Turvapiirid", "30 päeva plaan"] },
     ],
   },
   quote: {
@@ -175,7 +174,7 @@ export const et: Content = {
     rows: [
       ["Grupi suurus", "2–4 juhti"],
       ["Formaat", "Kohapeal Tallinnas või Helsingis või otse veebis (videokõne, ekraani jagamine, sama praktiline formaat)"],
-      ["Kestus", "4 tundi (kohapeal koos lõunaga)"],
+      ["Kestus", "6 tundi (kohapeal koos lõunaga)"],
       ["Keel", "Eesti, soome või inglise. Iga grupp toimub ühes keeles, mille valid broneerimisel."],
       ["Töövahendid", "Claude või ChatGPT, sinu valik. Seadistame selle, mis sulle sobib."],
       ["Võta kaasa", "Sülearvuti ja telefon. Soovitame tasulist Claude Pro või ChatGPT Plus paketti (umbes 20 €/kuus); aitame selle seadistada."],
@@ -184,9 +183,8 @@ export const et: Content = {
     priceLabel: "Hind inimese kohta",
     price: "500 €",
     priceNote: "+ KM",
-    vat: "Eesti 24% → 620 € · Soome 25,5% → 627,50 €",
     cta: "Broneeri koht hinnaga 500 € + KM",
-    guarantee: "Kui sa ei lahku nii, et AI on seadistatud ja kolm kasutusjuhtu töötavad, tagastame kogu summa.",
+    guarantee: "Kui sa ei lahku nii, et AI on seadistatud ja üks kasutusjuht töötab, tagastame kogu summa.",
     bookTitle: "Broneeri oma grupp",
   },
   faq: {
@@ -207,7 +205,7 @@ export const et: Content = {
     ],
   },
   final: {
-    h2a: "Nelja tunni pärast võid olla juht,",
+    h2a: "Kuue tunni pärast võid olla juht,",
     h2b: "kes näitab, mitte ei räägi.",
     cta: "Broneeri oma koht: 500 € + KM",
     privateText: "Soovid privaatset töötuba oma juhtkonnale?",

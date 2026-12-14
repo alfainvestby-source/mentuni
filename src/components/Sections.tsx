@@ -125,7 +125,7 @@ export function Problem({ c }: { c: Content }) {
           ))}
         </Reveal>
       </div>
-      <div className="relative mx-auto grid max-w-6xl gap-3 px-5 pb-20 pt-12 sm:grid-cols-2 md:grid-cols-4 md:pb-28">
+      <div className="relative mx-auto grid max-w-6xl gap-3 px-5 pb-20 pt-12 sm:grid-cols-3 md:pb-28">
         {c.problem.stats.map((s, i) => (
           <Reveal key={s.label} delay={i * 80}>
             <div className="flex h-full min-h-[190px] flex-col justify-between gap-6 rounded-2xl bg-mist p-5">
@@ -361,8 +361,7 @@ export function Details({ c, lang }: { c: Content; lang: Lang }) {
             <div className="mt-6 rounded-2xl bg-dark p-6 text-white">
               <div className="text-[12px] uppercase tracking-wide text-white/50">{d.priceLabel}</div>
               <div className={`${headingCls} mt-2 text-6xl`}>{d.price} <span className="text-2xl text-white/50">{d.priceNote}</span></div>
-              <div className="mt-2 text-[13px] text-white/60">{d.vat}</div>
-              <div className="mt-5 flex items-start gap-2 rounded-lg bg-white/5 p-3 text-[13px] text-white/80 ring-1 ring-white/10"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent" />{d.guarantee}</div>
+                            <div className="mt-5 flex items-start gap-2 rounded-lg bg-white/5 p-3 text-[13px] text-white/80 ring-1 ring-white/10"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent" />{d.guarantee}</div>
             </div>
           </div>
           <div className="rounded-2xl bg-white p-6 md:p-8">
@@ -503,8 +502,7 @@ export function FloatingCta({ c }: { c: Content }) {
     return () => { io?.disconnect(); window.removeEventListener("scroll", on); };
   }, []);
   return (
-    <a href="#book" aria-label={c.ui.reserve} className={`fixed bottom-4 right-4 z-40 flex items-center gap-1 rounded-full bg-ink p-1.5 pr-4 text-white shadow-[0_10px_40px_rgba(0,0,0,.35)] transition duration-500 ${show ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-6 opacity-0"}`}>
-      <span className="rounded-full bg-primary px-4 py-2.5 text-[13px] font-medium">{c.ui.reserve}</span>
+    <a href="#book" aria-label={c.ui.reserve} className={`fixed bottom-4 right-4 z-40 flex items-center gap-1 rounded-full bg-ink px-4 py-2.5 text-white shadow-[0_10px_40px_rgba(0,0,0,.35)] transition duration-500 ${show ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-6 opacity-0"}`}>
       <span className="flex flex-col items-center px-1 text-[10px] leading-tight text-white/85"><CalendarDays className="h-4 w-4" />{c.ui.bookShort}</span>
     </a>
   );

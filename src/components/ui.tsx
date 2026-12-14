@@ -37,7 +37,7 @@ export function Btn({ href, children, variant = "dark", className = "", onClick 
     accent: "bg-accent text-ink hover:brightness-95",
   }[variant];
   return (
-    <a href={href} onClick={onClick} className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13px] font-medium shadow-sm transition ${styles} ${className}`}>
+    <a href={href} onClick={onClick} className={`inline-flex items-center gap-2 whitespace-nowrap rounded-full px-5 py-2.5 text-[13px] font-medium shadow-sm transition ${styles} ${className}`}>
       {children}
     </a>
   );

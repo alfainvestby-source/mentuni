@@ -5,9 +5,9 @@ export const fi: Content = {
   lang: "fi" as Lang,
   seo: {
     title: "Tekoälykoulutus toimitusjohtajille · AI-valmis johtaja | Mentuni",
-    description: "Käytännön 4 tunnin tekoälytyöpaja toimitusjohtajille ja perustajille, 2–4 johtajaa ryhmässä. Helsingissä tai verkossa. 500 € + ALV.",
+    description: "Käytännön 6 tunnin tekoälytyöpaja toimitusjohtajille ja perustajille, 2–4 johtajaa ryhmässä. Helsingissä tai verkossa. 500 € + ALV.",
     ogTitle: "Useimmat johtajat hyväksyvät tekoälybudjetteja. Harva osaa näyttää, miten itse käyttää tekoälyä.",
-    ogDescription: "4 tuntia, kannettava auki, 2–4 johtajaa ryhmässä. Lähdet niin, että tekoäly on käyttöönotettu ja tekee töitä puolestasi.",
+    ogDescription: "6 tuntia, kannettava auki, 2–4 johtajaa ryhmässä. Lähdet niin, että tekoäly on käyttöönotettu ja tekee töitä puolestasi.",
     keywords: "tekoälykoulutus johdolle, tekoäly toimitusjohtaja, ChatGPT koulutus, Claude koulutus, tekoälytyöpaja Helsinki, tekoäly johtamisessa",
   },
   ui: {
@@ -68,10 +68,10 @@ export const fi: Content = {
   ],
   hero: {
     eyebrow: "Toimitusjohtajille ja perustajille · Helsinki · Tallinna · Verkossa",
-    h1a: "Älä delegoi tekoälyä.",
+    h1a: "Tekoälykoulutus toimitusjohtajille.",
     h1b: "Ala käyttää sitä itse.",
-    sub: "Käytännönläheinen 4 tunnin työpaja toimitusjohtajille, ryhmässä vain 2–4 henkeä. Ota mukaan kannettava ja oikeat työtehtäväsi. Lähdet niin, että Claude tai ChatGPT on käyttöönotettu osaksi arkeasi, ja sinulla on 30 päivän suunnitelma tekoälyn viemiseksi johtoryhmääsi.",
-    facts: ["4 tuntia", "2–4 johtajaa ryhmässä", "Helsinki, Tallinna tai verkossa", "suomeksi, viroksi tai englanniksi", "500 € + ALV"],
+    sub: "Käytännönläheinen 6 tunnin työpaja toimitusjohtajille, ryhmässä vain 2–4 henkeä. Ota mukaan kannettava ja oikeat työtehtäväsi. Lähdet niin, että Claude tai ChatGPT on käyttöönotettu osaksi arkeasi, ja sinulla on 30 päivän suunnitelma tekoälyn viemiseksi johtoryhmääsi.",
+    facts: ["6 tuntia", "2–4 johtajaa ryhmässä", "Helsinki, Tallinna tai verkossa", "suomeksi, viroksi tai englanniksi", "500 € + ALV"],
   },
   tickerLabel: "Työstät näitä",
   ticker: ["Hallitusmuistio", "Sijoittajapäivitys", "Sähköpostitiivistelmä", "Aamukatsaus", "Kokoukseen valmistautuminen", "Kilpailijakatsaus", "Päätöksenteon tuki", "Roolikuvaus tekoälylle", "Viikoittainen tilannekuva", "30 päivän suunnitelma"],
@@ -84,9 +84,8 @@ export const fi: Content = {
     ],
     stats: [
       { label: "johtajaa huoneessa, lähempänä yksityisvalmennusta kuin koulutusta", value: "2–4", suffix: "" },
-      { label: "Käytännönläheinen, kannettava auki, ei teoriakalvoja", value: "4", suffix: " tuntia" },
+      { label: "Käytännönläheinen, kannettava auki, teoriakalvot minimissä", value: "6", suffix: " tuntia" },
       { label: "toimivaa käyttötapausta omalla materiaalillasi", value: "3", suffix: "" },
-      { label: "Suunnitelma, kunnes tekoäly on tapa sinulle ja tiimillesi", value: "30", suffix: " päivää" },
     ],
   },
   outcome: {
@@ -104,17 +103,17 @@ export const fi: Content = {
   },
   agenda: {
     eyebrow: "Ohjelma",
-    h2a: "4 tuntia.",
-    h2b: "Kannettava auki. Ei teoriakalvoja.",
+    h2a: "6 tuntia.",
+    h2b: "Kannettava auki. Teoriakalvot minimissä.",
     intro: "Kun huoneessa on vain 2–4 johtajaa, tämä on lähempänä yksityisvalmennusta kuin koulutusta. Jokainen harjoitus tehdään omilla dokumenteillasi ja päätöksilläsi, ja otat käyttöön valitsemasi avustajan: **Clauden tai ChatGPT:n**.",
-    breakNote: "2:00–2:15 Tauko",
+    breakNote: "2:30–3:15 Lounastauko",
     rows: [
       { time: "0:00–0:30", title: "Johtajan ajattelutapa", text: "Viisi periaatetta tekoälyä käyttävälle johtajalle: oma työkalupakki, näytä älä kerro, hae vipuvaikutusta äläkä minuutteja, tekeminen edellä, vapauta muut odottamasta.", chips: ["Oma työkalupakki", "Näytä, älä kerro", "Tekeminen edellä"] },
-      { time: "0:30–1:15", title: "Käyttöönottosprintti", text: "Asetat avustajan, omat ohjeet ja puhelimen aloitusnäytön. Kirjoitat roolikuvauksesi tekoälylle paikan päällä.", chips: ["Avustaja asetettu", "Puhelimen aloitusnäyttö", "Roolikuvaus valmis"] },
-      { time: "1:15–2:00", title: "Ajattele → Jalosta → Varmista", text: "Yksinkertainen menetelmä tekoälyn käyttämiseen ajattelukumppanina ilman, että ulkoistat harkintasi. Harjoittelet omalla hallitusmuistiollasi tai sijoittajapäivityksellä.", chips: ["Ajattele", "Jalosta", "Varmista"] },
-      { time: "2:15–3:00", title: "Toimitusjohtajan käyttötapaukset", text: "Päätöksenteon tuki ja skenaariot, kokousmuistiinpanot ja sovittujen asioiden seuranta, kilpailijakatsaukset, viikoittainen liiketoiminnan tilannekuva.", chips: ["Päätöksenteon tuki", "Asioiden seuranta", "Kilpailijakatsaus"] },
-      { time: "3:00–3:30", title: "Automaatiot, jotka toimivat ilman sinua", text: "Rakennat yhden: sähköpostitiivistelmän, aamukatsauksen tai kokoukseen valmistautumisen paketin.", chips: ["Sähköpostitiivistelmä", "Aamukatsaus", "Automaatio käynnissä"] },
-      { time: "3:30–4:00", title: "Organisaation johtaminen", text: "Viisi kysymystä johtoryhmällesi, pelisäännöt (tietoturva, data, harkinta) ja 30 päivän suunnitelmasi.", chips: ["5 kysymystä johtoryhmälle", "Pelisäännöt", "30 päivän suunnitelma"] },
+      { time: "0:30–1:30", title: "Käyttöönottosprintti", text: "Asetat avustajan, omat ohjeet ja puhelimen aloitusnäytön. Kirjoitat roolikuvauksesi tekoälylle paikan päällä.", chips: ["Avustaja asetettu", "Puhelimen aloitusnäyttö", "Roolikuvaus valmis"] },
+      { time: "1:30–2:30", title: "Ajattele → Jalosta → Varmista", text: "Yksinkertainen menetelmä tekoälyn käyttämiseen ajattelukumppanina ilman, että ulkoistat harkintasi. Harjoittelet omalla hallitusmuistiollasi tai sijoittajapäivityksellä.", chips: ["Ajattele", "Jalosta", "Varmista"] },
+      { time: "3:15–4:30", title: "Toimitusjohtajan käyttötapaukset", text: "Päätöksenteon tuki ja skenaariot, kokousmuistiinpanot ja sovittujen asioiden seuranta, kilpailijakatsaukset, viikoittainen liiketoiminnan tilannekuva.", chips: ["Päätöksenteon tuki", "Asioiden seuranta", "Kilpailijakatsaus"] },
+      { time: "4:30–5:15", title: "Automaatiot, jotka toimivat ilman sinua", text: "Rakennat yhden: sähköpostitiivistelmän, aamukatsauksen tai kokoukseen valmistautumisen paketin.", chips: ["Sähköpostitiivistelmä", "Aamukatsaus", "Automaatio käynnissä"] },
+      { time: "5:15–6:00", title: "Organisaation johtaminen", text: "Viisi kysymystä johtoryhmällesi, pelisäännöt (tietoturva, data, harkinta) ja 30 päivän suunnitelmasi.", chips: ["5 kysymystä johtoryhmälle", "Pelisäännöt", "30 päivän suunnitelma"] },
     ],
   },
   quote: {
@@ -175,7 +174,7 @@ export const fi: Content = {
     rows: [
       ["Ryhmän koko", "2–4 johtajaa"],
       ["Toteutus", "Paikan päällä Helsingissä tai Tallinnassa tai suorana verkossa (videopuhelu, näytön jakaminen, sama käytännönläheinen muoto)"],
-      ["Kesto", "4 tuntia (paikan päällä lounas sisältyy)"],
+      ["Kesto", "6 tuntia (paikan päällä lounas sisältyy)"],
       ["Kieli", "Suomi, viro tai englanti. Jokainen ryhmä toimii yhdellä kielellä, jonka valitset varatessa."],
       ["Työkalut", "Claude tai ChatGPT, sinun valintasi. Otamme käyttöön sen, joka sopii sinulle."],
       ["Ota mukaan", "Kannettava ja puhelin. Suosittelemme maksullista Claude Pro- tai ChatGPT Plus -tilausta (noin 20 €/kk); autamme sen käyttöönotossa."],
@@ -184,9 +183,8 @@ export const fi: Content = {
     priceLabel: "Hinta / henkilö",
     price: "500 €",
     priceNote: "+ ALV",
-    vat: "Suomi 25,5 % → 627,50 € · Viro 24 % → 620 €",
     cta: "Varaa paikkasi hintaan 500 € + ALV",
-    guarantee: "Jos et lähde niin, että tekoäly on käyttöönotettu ja kolme käyttötapausta toimii, palautamme koko summan.",
+    guarantee: "Jos et lähde niin, että tekoäly on käyttöönotettu ja yksi käyttötapaus toimii, palautamme koko summan.",
     bookTitle: "Varaa ryhmäsi",
   },
   faq: {
@@ -207,7 +205,7 @@ export const fi: Content = {
     ],
   },
   final: {
-    h2a: "Neljän tunnin päästä voit olla johtaja,",
+    h2a: "Kuuden tunnin päästä voit olla johtaja,",
     h2b: "joka näyttää eikä vain kerro.",
     cta: "Varaa paikkasi: 500 € + ALV",
     privateText: "Haluatko yksityisen työpajan johtoryhmällesi?",

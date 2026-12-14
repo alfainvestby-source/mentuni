@@ -5,9 +5,9 @@ export const en = {
   seo: {
     title: "AI Workshop for CEOs · Tallinn, Helsinki & Online | Mentuni",
     description:
-      "Hands-on 4-hour AI workshop for CEOs and founders, 2–4 per group. Set up Claude or ChatGPT, get 3 working use cases and a 30-day plan. €500 + VAT.",
+      "Hands-on 6-hour AI workshop for CEOs and founders, 2–4 per group. Set up Claude or ChatGPT, get 3 working use cases and a 30-day plan. €500 + VAT.",
     ogTitle: "Most CEOs approve AI budgets. Few can show how they use AI.",
-    ogDescription: "4 hours, laptop open, 2–4 CEOs per group. Walk out with AI set up and working for you.",
+    ogDescription: "6 hours, laptop open, 2–4 CEOs per group. Walk out with AI set up and working for you.",
     keywords: "AI workshop for CEOs, AI training for executives, ChatGPT for CEOs, Claude for executives, AI for founders Tallinn, AI leadership Helsinki",
   },
   ui: {
@@ -68,10 +68,10 @@ export const en = {
   ],
   hero: {
     eyebrow: "For CEOs and founders · Tallinn · Helsinki · Online",
-    h1a: "Stop delegating AI.",
+    h1a: "AI training for CEOs.",
     h1b: "Start using it yourself.",
-    sub: "A hands-on 4-hour workshop for CEOs, in groups of just 2–4. Bring your laptop and your real work. Leave with Claude or ChatGPT set up and running in your daily routine, and a 30-day plan to bring it into your leadership team.",
-    facts: ["4 hours", "2–4 CEOs per group", "Tallinn, Helsinki or online", "Estonian, Finnish or English", "€500 + VAT"],
+    sub: "A hands-on 6-hour workshop for CEOs, in groups of just 2–4. Bring your laptop and your real work. Leave with Claude or ChatGPT set up and running in your daily routine, and a 30-day plan to bring it into your leadership team.",
+    facts: ["6 hours", "2–4 CEOs per group", "Tallinn, Helsinki or online", "Estonian, Finnish or English", "€500 + VAT"],
   },
   tickerLabel: "You'll work on",
   ticker: ["Board memo", "Investor update", "Inbox digest", "Morning briefing", "Meeting prep", "Competitor brief", "Decision support", "Role Context Document", "Weekly business pulse", "30-day plan"],
@@ -84,9 +84,8 @@ export const en = {
     ],
     stats: [
       { label: "CEOs in the room, closer to private coaching than a class", value: "2–4", suffix: "" },
-      { label: "Hands-on, laptop open, no theory slides", value: "4", suffix: " hours" },
+      { label: "Hands-on, laptop open, theory slides kept to a minimum", value: "6", suffix: " hours" },
       { label: "Working use cases on your own material", value: "3", suffix: "" },
-      { label: "Plan until AI is a habit for you and your team", value: "30", suffix: " days" },
     ],
   },
   outcome: {
@@ -104,17 +103,17 @@ export const en = {
   },
   agenda: {
     eyebrow: "Agenda",
-    h2a: "4 hours.",
-    h2b: "Laptop open. No theory slides.",
+    h2a: "6 hours.",
+    h2b: "Laptop open. Theory kept to a minimum.",
     intro: "With only 2–4 CEOs in the room, this is closer to private coaching than a class. Every exercise uses your own documents and decisions, and you set up the assistant you choose: **Claude or ChatGPT**.",
-    breakNote: "2:00–2:15 Break",
+    breakNote: "2:30–3:15 Lunch break",
     rows: [
       { time: "0:00–0:30", title: "The executive mindset", text: "Five principles for leaders using AI: own your stack, show don't tell, optimise for leverage not minutes, bias to doing, unblock others.", chips: ["Own your stack", "Show, don't tell", "Bias to doing"] },
-      { time: "0:30–1:15", title: "Setup sprint", text: "Configure your assistant, custom instructions and phone home screen. Write your Role Context Document live.", chips: ["Assistant set up", "Phone home screen", "Role document drafted"] },
-      { time: "1:15–2:00", title: "Think → Refine → Validate", text: "A simple method for using AI as a thought partner without outsourcing your judgment. Practice on your own board memo or investor update.", chips: ["Think", "Refine", "Validate"] },
-      { time: "2:15–3:00", title: "CEO use cases", text: "Decision support and scenarios, meeting notes and follow-through, competitor briefings, weekly business pulse.", chips: ["Decision support", "Meeting follow-through", "Competitor brief"] },
-      { time: "3:00–3:30", title: "Automations that run without you", text: "Build one: an inbox digest, a morning briefing or a meeting-prep pack.", chips: ["Inbox digest", "Morning briefing", "Automation live"] },
-      { time: "3:30–4:00", title: "Leading the organisation", text: "Five questions to put to your leadership team, guardrails (security, data, judgment) and your 30-day plan.", chips: ["5 team questions", "Guardrails", "30-day plan"] },
+      { time: "0:30–1:30", title: "Setup sprint", text: "Configure your assistant, custom instructions and phone home screen. Write your Role Context Document live.", chips: ["Assistant set up", "Phone home screen", "Role document drafted"] },
+      { time: "1:30–2:30", title: "Think → Refine → Validate", text: "A simple method for using AI as a thought partner without outsourcing your judgment. Practice on your own board memo or investor update.", chips: ["Think", "Refine", "Validate"] },
+      { time: "3:15–4:30", title: "CEO use cases", text: "Decision support and scenarios, meeting notes and follow-through, competitor briefings, weekly business pulse.", chips: ["Decision support", "Meeting follow-through", "Competitor brief"] },
+      { time: "4:30–5:15", title: "Automations that run without you", text: "Build one: an inbox digest, a morning briefing or a meeting-prep pack.", chips: ["Inbox digest", "Morning briefing", "Automation live"] },
+      { time: "5:15–6:00", title: "Leading the organisation", text: "Five questions to put to your leadership team, guardrails (security, data, judgment) and your 30-day plan.", chips: ["5 team questions", "Guardrails", "30-day plan"] },
     ],
   },
   quote: {
@@ -176,7 +175,7 @@ export const en = {
     rows: [
       ["Group size", "2–4 CEOs"],
       ["Format", "In person in Tallinn or Helsinki, or live online (video call, screen sharing, same hands-on format)"],
-      ["Duration", "4 hours (lunch included in person)"],
+      ["Duration", "6 hours (lunch included in person)"],
       ["Language", "Estonian, Finnish or English. Each group runs in one language, chosen at booking."],
       ["Tools", "Claude or ChatGPT, your choice. We set up the one that fits you."],
       ["Bring", "Laptop and phone. A paid Claude Pro or ChatGPT Plus plan (about €20/month) is recommended; we'll help you set it up."],
@@ -185,9 +184,8 @@ export const en = {
     priceLabel: "Price per person",
     price: "€500",
     priceNote: "+ VAT",
-    vat: "Estonia 24% → €620 · Finland 25.5% → €627.50",
     cta: "Reserve your seat for €500 + VAT",
-    guarantee: "If you don't leave with AI set up and three use cases working, we'll refund you in full.",
+    guarantee: "If you don't leave with AI set up and one use case working, we'll refund you in full.",
     bookTitle: "Book your group",
   },
   faq: {
@@ -208,7 +206,7 @@ export const en = {
     ],
   },
   final: {
-    h2a: "Four hours from now, you could be the CEO",
+    h2a: "Six hours from now, you could be the CEO",
     h2b: "who shows, not tells.",
     cta: "Reserve your seat: €500 + VAT",
     privateText: "Prefer a private session for your leadership team?",

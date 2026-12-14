@@ -1,6 +1,6 @@
 # Mentuni
 
-Landing page for "The AI-Ready CEO", a 4-hour AI workshop for CEOs and founders, in Estonian, Finnish and English.
+Landing page for "The AI-Ready CEO", a 6-hour AI workshop for CEOs and founders, in Estonian, Finnish and English.
 
 Stack matches presslio: Vite, React, TypeScript and Tailwind, built to static files and served by an nginx
 container behind Traefik on the majengo VPS. Layout follows the `/demo/oas` page in presslio-v001.
