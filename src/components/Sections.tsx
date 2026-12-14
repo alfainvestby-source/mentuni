@@ -8,6 +8,7 @@ import { COMPANY, CONTACT_EMAIL } from "../lib/config";
 import { privacyPathFor, type Lang } from "../lib/i18n";
 import Booking, { nextGroupsLine } from "./Booking";
 import Landscape from "./Landscape";
+import { openConsent } from "../lib/analytics";
 import { LangSwitch } from "./Nav";
 import { Btn, Eyebrow, headingCls, Kicker, Logo, PaperBall, Reveal, Rich, TORN_BOTTOM, TORN_TOP } from "./ui";
 
@@ -474,6 +475,7 @@ export function Footer({ c, lang }: { c: Content; lang: Lang }) {
                 <li><a href={`mailto:${CONTACT_EMAIL}`} className="text-[13px] text-white/85 hover:text-accent">{CONTACT_EMAIL}</a></li>
                 <li className="text-[13px] leading-relaxed text-white/55">{COMPANY.name}<br />{COMPANY.address}</li>
                 <li><a href={privacyPathFor(lang)} className="text-[13px] text-white/85 hover:text-accent">{c.ui.footer.privacy}</a></li>
+                <li><button type="button" onClick={openConsent} className="text-[13px] text-white/85 hover:text-accent">{c.ui.consent.settings}</button></li>
               </ul>
             </div>
           </div>

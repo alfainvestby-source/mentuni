@@ -2,8 +2,10 @@ import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import { PRIVACY } from "../content/privacy";
+import Consent from "../components/Consent";
 import { LangSwitch } from "../components/Nav";
 import { Logo, headingCls } from "../components/ui";
+import { openConsent } from "../lib/analytics";
 import { LOCALE, pathFor, privacyPathFor, type Lang } from "../lib/i18n";
 
 // Turns bare URLs into links.
@@ -47,9 +49,13 @@ export default function Privacy({ lang }: { lang: Lang }) {
               </ul>
             )}
             {s.after?.map((t, i) => <p key={`a${i}`} className="mt-4 text-[15px] leading-relaxed text-ink/75"><Linked text={t} /></p>)}
+            {s.consentButton && (
+              <button type="button" onClick={openConsent} className="mt-4 rounded-full bg-mist px-5 py-2.5 text-[13px] font-medium text-ink transition hover:bg-paper">{d.cookieSettings}</button>
+            )}
           </section>
         ))}
       </main>
+      <Consent lang={lang} />
     </div>
   );
 }

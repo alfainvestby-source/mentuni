@@ -42,5 +42,5 @@ Booking and checklist forms post JSON to `VITE_FORM_ENDPOINT` when it is set at 
 
 - Trainer photo, bio lines, quote, LinkedIn link (marked TODO in `src/content/en.ts`).
 - Testimonials and participant logos after the pilot groups. The section is left out until they exist.
-- Terms of sale page (cancellation and transfer policy). The privacy policy exists in all three languages (`src/content/privacy.ts`); the company is `COMPANY` in `src/lib/config.ts`. Add the registry code there. Cookie consent is not needed while the site sets no cookies and has no analytics. If analytics, a booking widget or card payments are added, update the policy first.
+- Terms of sale page (cancellation and transfer policy). The privacy policy exists in all three languages (`src/content/privacy.ts`); the company is `COMPANY` in `src/lib/config.ts`. Add the registry code there. Google Analytics (`src/lib/analytics.ts`, measurement ID `G-2DH7JHLH2V`) loads only after a visitor accepts it in the cookie banner (`src/components/Consent.tsx`); the choice is kept in localStorage and can be changed from the footer. If another tracker, a booking widget or card payments are added, update the policy and the banner first.
 - Native review of the Estonian and Finnish copy before launch.

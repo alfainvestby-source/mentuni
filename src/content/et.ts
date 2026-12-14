@@ -58,6 +58,13 @@ export const et: Content = {
       privacy: "Privaatsuspoliitika",
       rights: "Mentuni",
     },
+    consent: {
+      text: "Soovime külastusi mõõta Google Analyticsiga. See salvestab sinu seadmesse küpsiseid ja saadab kasutusandmeid Google’ile, kuid ainult siis, kui nõustud.",
+      accept: "Nõustun",
+      decline: "Keeldun",
+      settings: "Küpsiste seaded",
+      privacy: "Privaatsuspoliitika",
+    },
   },
   nav: [
     { label: "Tulemus", href: "#outcome" },

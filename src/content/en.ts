@@ -58,6 +58,13 @@ export const en = {
       privacy: "Privacy policy",
       rights: "Mentuni",
     },
+    consent: {
+      text: "We would like to measure visits with Google Analytics. It sets cookies and sends usage data to Google, but only if you accept.",
+      accept: "Accept",
+      decline: "Decline",
+      settings: "Cookie settings",
+      privacy: "Privacy policy",
+    },
   },
   nav: [
     { label: "Outcome", href: "#outcome" },

@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { CONTENT } from "../content";
+import Consent from "../components/Consent";
 import Nav from "../components/Nav";
 import { Agenda, Audience, Details, Faq, FloatingCta, Footer, Hero, Marquee, Method, Outcome, Plan, Problem, Trainer } from "../components/Sections";
 import { LOCALE, type Lang } from "../lib/i18n";
@@ -29,6 +30,7 @@ export default function Landing({ lang }: { lang: Lang }) {
       </main>
       <Footer c={c} lang={lang} />
       <FloatingCta c={c} />
+      <Consent lang={lang} />
     </div>
   );
 }

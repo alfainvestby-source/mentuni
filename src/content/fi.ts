@@ -58,6 +58,13 @@ export const fi: Content = {
       privacy: "Tietosuojaseloste",
       rights: "Mentuni",
     },
+    consent: {
+      text: "Haluamme mitata vierailuja Google Analyticsilla. Se tallentaa laitteellesi evästeitä ja lähettää käyttötietoja Googlelle, mutta vain jos hyväksyt.",
+      accept: "Hyväksy",
+      decline: "Kieltäydy",
+      settings: "Evästeasetukset",
+      privacy: "Tietosuojaseloste",
+    },
   },
   nav: [
     { label: "Lopputulos", href: "#outcome" },
