@@ -81,7 +81,7 @@ export const fi: Content = {
     facts: ["6 tuntia", "2–4 johtajaa ryhmässä", "Helsinki, Tallinna tai verkossa", "suomeksi, viroksi tai englanniksi", "500 €"],
   },
   tickerLabel: "Työstät näitä",
-  ticker: ["Hallitusmuistio", "Sijoittajapäivitys", "Sähköpostitiivistelmä", "Aamukatsaus", "Kokoukseen valmistautuminen", "Kilpailijakatsaus", "Päätöksenteon tuki", "Roolikuvaus tekoälylle", "Viikoittainen tilannekuva", "30 päivän suunnitelma"],
+  ticker: ["Hallitusmuistio", "Sijoittajapäivitys", "Sähköpostitiivistelmä", "Aamukatsaus", "Kokoukseen valmistautuminen", "Kilpailijakatsaus", "Myyntianalyysi", "Päätöksenteon tuki", "Toinen kehote", "Roolikuvaus tekoälylle", "Viikoittainen tilannekuva", "30 päivän suunnitelma"],
   problem: {
     h2: "Tiimisi katsoo, miten itse käytät tekoälyä",
     p: [
@@ -90,9 +90,9 @@ export const fi: Content = {
       "Toimivan perustason saa haltuun muutamassa tunnissa.",
     ],
     stats: [
-      { label: "johtajaa huoneessa, lähempänä yksityisvalmennusta kuin koulutusta", value: "2–4", suffix: "" },
+      { label: "johtajaa huoneessa, lähempänä yksityisvalmennusta kuin koulutusta", value: "1–2", suffix: "" },
       { label: "Käytännönläheinen, kannettava auki, teoriakalvot minimissä", value: "6", suffix: " tuntia" },
-      { label: "toimivaa käyttötapausta omalla materiaalillasi", value: "3", suffix: "" },
+      { label: "toimivaa käyttötapausta omalla materiaalillasi", value: "1–3", suffix: "" },
     ],
   },
   outcome: {
@@ -103,7 +103,7 @@ export const fi: Content = {
     items: [
       { title: "Oma tekoälytyökalupakkisi, valmiiksi asetettuna", text: "Avustaja, haku, kokousmuistiinpanot ja puheohjaus kannettavalla ja puhelimella, yhdistettynä sähköpostiisi ja kalenteriisi.", chips: ["Avustaja", "Haku", "Kokousmuistiinpanot", "Puhe", "Sähköposti + kalenteri"] },
       { title: "Roolikuvauksesi tekoälylle", text: "1–2 sivun dokumentti, joka kertoo tekoälylle, kuka olet, miten kirjoitat ja mitä yrityksesi tekee. Se parantaa jokaista vastausta ensimmäisestä päivästä alkaen.", chips: ["Kuka olet", "Miten kirjoitat", "Mitä yrityksesi tekee"] },
-      { title: "3 toimivaa käyttötapausta omalla materiaalillasi", text: "Hallitusmuistio, sijoittajapäivitys, päätös, joka on sinulla juuri nyt edessä.", chips: ["Hallitusmuistio", "Sijoittajapäivitys", "Oikea päätös"] },
+      { title: "1–3 toimivaa käyttötapausta omalla materiaalillasi", text: "Hallitusmuistio, jonka toinen kehote tarkastaa, analyysi omista myyntiluvuistasi ja päätös, joka on sinulla juuri nyt edessä.", chips: ["Hallitusmuistio", "Myyntianalyysi", "Oikea päätös"] },
       { title: "Yksi toimiva automaatio", text: "Esimerkiksi päivittäinen tiivistelmä sähköposteistasi, jotta et enää elä sähköpostissa.", chips: ["Sähköpostitiivistelmä", "Aamukatsaus", "Kokouspaketti"] },
       { title: "30 päivän suunnitelma", text: "Viikko viikolta, kunnes tekoäly on tapa ja johtoryhmäsi seuraa esimerkkiäsi.", chips: ["Viikko 1", "Viikko 2", "Viikko 3", "Viikko 4"] },
     ],
@@ -117,8 +117,8 @@ export const fi: Content = {
     rows: [
       { time: "0:00–0:30", title: "Johtajan ajattelutapa", text: "Viisi periaatetta tekoälyä käyttävälle johtajalle: oma työkalupakki, näytä tiimillesi, hae vipuvaikutusta, tekeminen edellä, vapauta muut odottamasta.", chips: ["Oma työkalupakki", "Näytä tiimillesi", "Tekeminen edellä"] },
       { time: "0:30–1:30", title: "Käyttöönottosprintti", text: "Asetat avustajan, omat ohjeet ja puhelimen aloitusnäytön. Kirjoitat roolikuvauksesi tekoälylle paikan päällä.", chips: ["Avustaja asetettu", "Puhelimen aloitusnäyttö", "Roolikuvaus valmis"] },
-      { time: "1:30–2:30", title: "Ajattele → Jalosta → Varmista", text: "Yksinkertainen menetelmä tekoälyn käyttämiseen ajattelukumppanina ilman, että ulkoistat harkintasi. Harjoittelet omalla hallitusmuistiollasi tai sijoittajapäivityksellä.", chips: ["Ajattele", "Jalosta", "Varmista"] },
-      { time: "3:15–4:30", title: "Toimitusjohtajan käyttötapaukset", text: "Päätöksenteon tuki ja skenaariot, kokousmuistiinpanot ja sovittujen asioiden seuranta, kilpailijakatsaukset, viikoittainen liiketoiminnan tilannekuva.", chips: ["Päätöksenteon tuki", "Asioiden seuranta", "Kilpailijakatsaus"] },
+      { time: "1:30–2:30", title: "Ajattele → Jalosta → Varmista", text: "Yksinkertainen menetelmä tekoälyn käyttämiseen ajattelukumppanina ilman, että ulkoistat harkintasi. Ensimmäinen kehote tekee työn, toinen saa tekoälyn etsimään omia virheitään. Harjoittelet omalla hallitusmuistiollasi tai sijoittajapäivityksellä.", chips: ["Ajattele", "Jalosta", "Toinen kehote"] },
+      { time: "3:15–4:30", title: "Sinun lukusi ja sinun markkinasi", text: "Analysoit myynnin vientitiedostoa: mitkä asiakkaat ja tuotteet tuottavat sinulle eniten, kasvaako myynti oikeasti vai vain kausivaihtelun mukana ja kenen tilaukset ovat alkaneet pienentyä. Sen jälkeen kilpailijakatsaus ja päätöksenteon tuki kysymykseen, joka sinulla on juuri nyt edessä.", chips: ["Myyntianalyysi", "Asiakaspoistuma", "Kilpailijakatsaus"] },
       { time: "4:30–5:15", title: "Automaatiot, jotka toimivat ilman sinua", text: "Rakennat yhden: sähköpostitiivistelmän, aamukatsauksen tai kokoukseen valmistautumisen paketin.", chips: ["Sähköpostitiivistelmä", "Aamukatsaus", "Automaatio käynnissä"] },
       { time: "5:15–6:00", title: "Organisaation johtaminen", text: "Viisi kysymystä johtoryhmällesi, pelisäännöt (tietoturva, data, harkinta) ja 30 päivän suunnitelmasi.", chips: ["5 kysymystä johtoryhmälle", "Pelisäännöt", "30 päivän suunnitelma"] },
     ],
@@ -148,7 +148,7 @@ export const fi: Content = {
     steps: [
       { t: "Ajattele", text: "Aloita omasta ajattelustasi. Rajaa ongelma ja kirjoita ensimmäinen versio." },
       { t: "Jalosta", text: "Käytä tekoälyä logiikan koetteluun, syvyyden lisäämiseen ja sävyn hiomiseen." },
-      { t: "Varmista", text: "Tarkista faktat ja lähteet, tee lopullinen päätös. Sinä olet tekijä." },
+      { t: "Varmista", text: "Lähetä toinen kehote (prompt), joka saa tekoälyn toimimaan kriittisenä hallituksen jäsenenä ja etsimään omia virheitään. Tarkista faktat ja lähteet, tee sitten lopullinen päätös. Sinä olet tekijä." },
     ],
   },
   plan: {
@@ -184,7 +184,7 @@ export const fi: Content = {
       ["Kesto", "6 tuntia (paikan päällä lounas sisältyy)"],
       ["Kieli", "Suomi, viro tai englanti. Jokainen ryhmä toimii yhdellä kielellä, jonka valitset varatessa."],
       ["Työkalut", "Claude tai ChatGPT, sinun valintasi. Otamme käyttöön sen, joka sopii sinulle."],
-      ["Ota mukaan", "Kannettava ja puhelin. Suosittelemme maksullista Claude Pro- tai ChatGPT Plus -tilausta (noin 20 €/kk); autamme sen käyttöönotossa."],
+      ["Ota mukaan", "Kannettava ja puhelin. Suosittelemme maksullista Claude Pro- tai ChatGPT Plus -tilausta (noin 20 €/kk); autamme sen käyttöönotossa. Jos tietosääntösi sallivat, tuo mukaan myynti- tai asiakastietojen vientitiedosto kirjanpito-ohjelmastasi. Meillä on myös esimerkkiaineisto."],
       ["Maksu", "Yrityksen laskulla, maksuaika 14 päivää. Korttimaksu ei ole vielä käytössä."],
     ] as [string, string][],
     priceLabel: "Hinta / henkilö",
@@ -205,6 +205,7 @@ export const fi: Content = {
       { q: "Claude vai ChatGPT: kumpi minun kannattaa valita?", a: "Molemmat ovat erinomaisia. Alussa saat 5 minuutin vertailun ja päätät itse. Moni johtaja päätyy käyttämään toista päivittäin ja toista silloin tällöin." },
       { q: "Mikä ero on paikan päällä ja verkossa järjestettävällä työpajalla?", a: "Sama sisältö, sama ryhmäkoko (2–4), sama lopputulos. Verkossa toimii hyvin, jos jaat näyttösi mielelläsi; paikan päällä mukaan tulevat lounas ja keskustelut muiden johtajien kanssa." },
       { q: "Ovatko yritykseni tiedot turvassa?", a: "Käymme tämän läpi työpajassa: yritystilit, mitä ei koskaan laiteta ilmaisiin työkaluihin ja miten asiat varmistetaan tietoturvatiimin kanssa. Työpajassa käytämme omaa materiaaliasi vain siinä määrin kuin se sinusta tuntuu hyvältä." },
+      { q: "Pitääkö minun tuoda omat tietoni?", a: "Ei. Meillä on esimerkkiaineisto myynnistä, joten kaikki pääsevät mukaan analyysiin. Jos tietosääntösi sallivat, voit tehdä samat vaiheet omalla myynti- tai asiakastietojen vientitiedostollasi." },
       { q: "Voinko tuoda johtoryhmäni mukaan?", a: "Kyllä. Varaa koko ryhmä (enintään 4 paikkaa) yksityiseksi työpajaksi johtoryhmällesi tai kysy yrityksen sisäisestä ohjelmasta suuremmalle tiimille." },
       { q: "Entä jos en pääse sovittuna päivänä?", a: "Voit siirtää paikkasi maksutta myöhempään ryhmään tai kollegalle viimeistään 7 päivää ennen työpajaa." },
       { q: "Millä kielellä työpaja pidetään?", a: "Suomeksi, viroksi tai englanniksi. Valitse kieli varatessa; jokainen ryhmä toimii yhdellä kielellä." },

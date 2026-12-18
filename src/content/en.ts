@@ -5,7 +5,7 @@ export const en = {
   seo: {
     title: "AI Training for CEOs in Tallinn, Helsinki and Online | Mentuni",
     description:
-      "Hands-on 6-hour AI training for CEOs and founders in groups of 2–4. Set up Claude or ChatGPT, build 3 working use cases and a 30-day plan. €500.",
+      "Hands-on 6-hour AI training for CEOs and founders in groups of 2–4. Set up Claude or ChatGPT, get working use cases on your own material and a 30-day plan. €500.",
     ogTitle: "AI training for CEOs | Mentuni",
     ogDescription: "6 hours hands-on, 2–4 CEOs per group. You leave with AI set up and working in your daily routine.",
     keywords: "AI workshop for CEOs, AI training for executives, ChatGPT for CEOs, Claude for executives, AI for founders Tallinn, AI leadership Helsinki",
@@ -81,7 +81,7 @@ export const en = {
     facts: ["6 hours", "2–4 CEOs per group", "Tallinn, Helsinki or online", "Estonian, Finnish or English", "€500"],
   },
   tickerLabel: "You'll work on",
-  ticker: ["Board memo", "Investor update", "Inbox digest", "Morning briefing", "Meeting prep", "Competitor brief", "Decision support", "Role Context Document", "Weekly business pulse", "30-day plan"],
+  ticker: ["Board memo", "Investor update", "Inbox digest", "Morning briefing", "Meeting prep", "Competitor brief", "Sales analysis", "Decision support", "Second prompt", "Role Context Document", "Weekly business pulse", "30-day plan"],
   problem: {
     h2: "Your team watches how you use AI",
     p: [
@@ -90,9 +90,9 @@ export const en = {
       "A working baseline takes a few hours.",
     ],
     stats: [
-      { label: "CEOs in the room, closer to private coaching than a class", value: "2–4", suffix: "" },
+      { label: "CEOs in the room, closer to private coaching than a class", value: "1–2", suffix: "" },
       { label: "Hands-on, laptop open, theory slides kept to a minimum", value: "6", suffix: " hours" },
-      { label: "Working use cases on your own material", value: "3", suffix: "" },
+      { label: "Working use cases on your own material", value: "1–3", suffix: "" },
     ],
   },
   outcome: {
@@ -103,7 +103,7 @@ export const en = {
     items: [
       { title: "Your personal AI stack, configured", text: "Assistant, search, meeting notes and voice set up on your laptop and phone, connected to your email and calendar.", chips: ["Assistant", "Search", "Meeting notes", "Voice", "Email + calendar"] },
       { title: "Your Role Context Document", text: "A 1–2 page brief that teaches your AI who you are, how you write and what your company does. It makes every answer better from day one.", chips: ["Who you are", "How you write", "What your company does"] },
-      { title: "3 working use cases on your own material", text: "A board memo, an investor update, a decision you're facing right now.", chips: ["Board memo", "Investor update", "Live decision"] },
+      { title: "1–3 working use cases on your own material", text: "A board memo checked by a second prompt, an analysis of your own sales numbers and a decision you're facing right now.", chips: ["Board memo", "Sales analysis", "Live decision"] },
       { title: "One automation running", text: "For example, a daily inbox digest so you stop living in your email.", chips: ["Inbox digest", "Morning briefing", "Meeting-prep pack"] },
       { title: "A 30-day plan", text: "Week by week, until AI is a habit and your leadership team is following you.", chips: ["Week 1", "Week 2", "Week 3", "Week 4"] },
     ],
@@ -117,8 +117,8 @@ export const en = {
     rows: [
       { time: "0:00–0:30", title: "The executive mindset", text: "Five principles for leaders using AI: own your stack, show your team, aim for leverage, bias to doing, unblock others.", chips: ["Own your stack", "Show your team", "Bias to doing"] },
       { time: "0:30–1:30", title: "Setup sprint", text: "Configure your assistant, custom instructions and phone home screen. Write your Role Context Document live.", chips: ["Assistant set up", "Phone home screen", "Role document drafted"] },
-      { time: "1:30–2:30", title: "Think → Refine → Validate", text: "A simple method for using AI as a thought partner without outsourcing your judgment. Practice on your own board memo or investor update.", chips: ["Think", "Refine", "Validate"] },
-      { time: "3:15–4:30", title: "CEO use cases", text: "Decision support and scenarios, meeting notes and follow-through, competitor briefings, weekly business pulse.", chips: ["Decision support", "Meeting follow-through", "Competitor brief"] },
+      { time: "1:30–2:30", title: "Think → Refine → Validate", text: "A simple method for using AI as a thought partner without outsourcing your judgment. The first prompt does the work, the second makes the AI hunt for its own mistakes. Practice on your own board memo or investor update.", chips: ["Think", "Refine", "Second prompt"] },
+      { time: "3:15–4:30", title: "Your numbers and your market", text: "Analyse a sales export: which customers and products earn you the most, whether sales really grow or just follow the season, and whose orders have started to shrink. Then a competitor brief and decision support for a question you're facing.", chips: ["Sales analysis", "Customer churn", "Competitor brief"] },
       { time: "4:30–5:15", title: "Automations that run without you", text: "Build one: an inbox digest, a morning briefing or a meeting-prep pack.", chips: ["Inbox digest", "Morning briefing", "Automation live"] },
       { time: "5:15–6:00", title: "Leading the organisation", text: "Five questions to put to your leadership team, guardrails (security, data, judgment) and your 30-day plan.", chips: ["5 team questions", "Guardrails", "30-day plan"] },
     ],
@@ -148,7 +148,7 @@ export const en = {
     steps: [
       { t: "Think", text: "Start with your own thinking. Scope the problem and draft your first take." },
       { t: "Refine", text: "Use AI to stress-test the logic, add depth and adapt the tone." },
-      { t: "Validate", text: "Check facts and sources, make the final call. You stay the author." },
+      { t: "Validate", text: "Send a second prompt that makes the AI act as a sceptical board member and look for its own mistakes. Check facts and sources, then make the final call. You stay the author." },
     ],
   },
   plan: {
@@ -185,7 +185,7 @@ export const en = {
       ["Duration", "6 hours (lunch included in person)"],
       ["Language", "Estonian, Finnish or English. Each group runs in one language, chosen at booking."],
       ["Tools", "Claude or ChatGPT, your choice. We set up the one that fits you."],
-      ["Bring", "Laptop and phone. A paid Claude Pro or ChatGPT Plus plan (about €20/month) is recommended; we'll help you set it up."],
+      ["Bring", "Laptop and phone. A paid Claude Pro or ChatGPT Plus plan (about €20/month) is recommended; we'll help you set it up. If your data rules allow it, bring a sales or customer export from your accounting system. We have sample data too."],
       ["Payment", "By company invoice, due in 14 days. Card payment is not available yet."],
     ] as [string, string][],
     priceLabel: "Price per person",
@@ -206,6 +206,7 @@ export const en = {
       { q: "Claude or ChatGPT: which should I choose?", a: "Both are excellent. We'll give you a 5-minute comparison at the start and you decide. Many CEOs end up using one daily and the other occasionally." },
       { q: "What's the difference between in person and online?", a: "Same content, same 2–4 group size, same outcome. Online works well if you're comfortable sharing your screen; in person adds lunch and conversation with peers." },
       { q: "Is my company data safe?", a: "We cover this in the session: business accounts, what never goes into free tools, and how to check with your security team. In the workshop we work on your own material only as far as you're comfortable." },
+      { q: "Do I have to bring my own data?", a: "No. We have sample sales data, so everyone can follow the analysis. If your data rules allow it, you can run the same steps on a sales or customer export of your own." },
       { q: "Can I bring my leadership team?", a: "Yes. Book the whole group (up to 4 seats) as a private session for your leadership team, or ask about an in-house program for larger teams." },
       { q: "What if I can't attend the date?", a: "Transfer your seat to a later session or to a colleague, free of charge up to 7 days before." },
       { q: "Which language is the workshop in?", a: "Estonian, Finnish or English. Pick your language when booking; each group runs in one language." },
