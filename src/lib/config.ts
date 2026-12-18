@@ -10,7 +10,7 @@ export type Session = {
   city: City;
   lang: Lang;
   date: string; // ISO date, e.g. "2027-02-10"
-  seatsLeft: number; // 0-4; 0 shows the waitlist
+  seatsLeft: number; // 0-2; 0 shows the waitlist
 };
 
 // Add real groups here. While the list is empty the page shows the
