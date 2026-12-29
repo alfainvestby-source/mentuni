@@ -1,6 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
 import {
-  ArrowRight, Briefcase, CalendarCheck, CalendarDays, Check, ClipboardCheck, Cog, Compass, FileText, Layers, Lightbulb,
+  ArrowRight, Briefcase, CalendarDays, Check, ClipboardCheck, Cog, Compass, FileText, Layers, Lightbulb,
   Loader2, Mail, Plus, ShieldCheck, SlidersHorizontal, Sparkles, UsersRound, Workflow,
 } from "lucide-react";
 import type { Content } from "../content";
@@ -57,7 +57,7 @@ export function Marquee({ c }: { c: Content }) {
 
 /* --------------------------------------------------------------- outcome */
 
-const OUTCOME_ICONS = [Layers, FileText, ClipboardCheck, Workflow, CalendarCheck];
+const OUTCOME_ICONS = [Layers, FileText, ClipboardCheck, Workflow];
 const STEP_MS = 7000;
 
 export function Outcome({ c }: { c: Content }) {
@@ -251,62 +251,6 @@ export function Audience({ c }: { c: Content }) {
         </div>
       </div>
     </section>
-  );
-}
-
-/* ------------------------------------------------------------------ plan */
-
-export function Plan({ c }: { c: Content }) {
-  const p = c.plan;
-  const [active, setActive] = useState(0);
-  return (
-    <section id="plan" className="bg-mist"><div className="mx-auto max-w-6xl px-5 py-20 md:py-28">
-      <Reveal className="text-center">
-        <Kicker>{p.eyebrow}</Kicker>
-        <h2 className={`${headingCls} text-4xl text-ink md:text-[52px]`}>{p.h2a} <span className="text-primary">{p.h2b}</span></h2>
-      </Reveal>
-      <div className="mt-12 hidden h-[330px] gap-2 md:flex">
-        {p.rows.map((r, i) => {
-          const on = i === active;
-          return (
-            <button key={i} onClick={() => setActive(i)} onMouseEnter={() => setActive(i)} className={`relative overflow-hidden rounded-2xl text-left transition-[flex-grow] duration-500 ${on ? "flex-[5] bg-primary text-white" : "flex-1 bg-white text-ink/70 hover:bg-white/60"}`}>
-              {on ? (
-                <div className="flex h-full animate-rise flex-col justify-between p-6">
-                  <div className="font-mono text-[12px] text-accent">{p.week} {i + 1}</div>
-                  <div>
-                    <div className="text-[11px] uppercase tracking-wide text-white/55">{p.focus}</div>
-                    <div className="mt-1 text-2xl font-medium leading-snug tracking-tight">{r.focus}</div>
-                    <div className="mt-6 text-[11px] uppercase tracking-wide text-white/55">{p.result}</div>
-                    <div className="mt-1 flex items-start gap-2 text-[15px] text-white/90"><Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" strokeWidth={3} />{r.result}</div>
-                  </div>
-                </div>
-              ) : (
-                <div className="flex h-full flex-col items-center justify-between py-5">
-                  <span className="font-mono text-[12px]">{i + 1}</span>
-                  <span className="whitespace-nowrap rotate-180 text-[15px] font-medium [writing-mode:vertical-rl]">{p.week} {i + 1}</span>
-                </div>
-              )}
-            </button>
-          );
-        })}
-      </div>
-      <div className="mt-10 space-y-2 md:hidden">
-        {p.rows.map((r, i) => {
-          const on = i === active;
-          return (
-            <div key={i} className={`overflow-hidden rounded-xl ${on ? "bg-primary text-white" : "bg-white"}`}>
-              <button onClick={() => setActive(i)} className="flex w-full items-center gap-3 p-4 text-left" aria-expanded={on}>
-                <span className={`font-mono text-[12px] ${on ? "text-accent" : "text-primary"}`}>{p.week} {i + 1}</span>
-                <span className="flex-1 text-[14px] font-medium">{r.focus}</span>
-                <Plus className={`h-4 w-4 transition-transform ${on ? "rotate-45" : ""}`} />
-              </button>
-              {on && <div className="flex items-start gap-2 px-4 pb-4 text-[13px] text-white/90"><Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" strokeWidth={3} />{r.result}</div>}
-            </div>
-          );
-        })}
-      </div>
-      <p className="mt-8 text-center text-[13px] text-ink/60">{p.included}</p>
-    </div></section>
   );
 }
 

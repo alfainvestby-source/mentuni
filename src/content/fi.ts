@@ -5,7 +5,7 @@ export const fi: Content = {
   lang: "fi" as Lang,
   seo: {
     title: "Tekoälykoulutus toimitusjohtajille Helsingissä | Mentuni",
-    description: "Käytännön 6 tunnin tekoälykoulutus toimitusjohtajille, 1–2 johtajaa ryhmässä. Otat Clauden tai ChatGPT:n käyttöön ja saat 30 päivän suunnitelman. 500 €.",
+    description: "Käytännön 6 tunnin tekoälykoulutus toimitusjohtajille, 1–2 johtajaa ryhmässä. Otat Clauden tai ChatGPT:n käyttöön ja saat toimivia käyttötapauksia omalla materiaalillasi. 500 €.",
     ogTitle: "Tekoälykoulutus toimitusjohtajille | Mentuni",
     ogDescription: "6 tuntia käytännön työtä, 1–2 johtajaa ryhmässä. Lähdet niin, että tekoäly on käytössä omassa arjessasi.",
     keywords: "tekoälykoulutus johdolle, tekoäly toimitusjohtaja, ChatGPT koulutus, Claude koulutus, tekoälytyöpaja Helsinki, tekoäly johtamisessa",
@@ -46,12 +46,11 @@ export const fi: Content = {
       required: "Anna nimesi ja kelvollinen sähköpostiosoite.",
     },
     footer: {
-      tagline: "Käytännönläheisiä tekoälytyöpajoja toimitusjohtajille ja perustajille. Pienet ryhmät, oma työsi, 30 päivän suunnitelma.",
+      tagline: "Käytännönläheisiä tekoälytyöpajoja toimitusjohtajille ja perustajille. Pienet ryhmät, oma työsi.",
       contact: "Yhteys",
       workshop: "Työpaja",
       links: [
         ["Ohjelma", "#agenda"],
-        ["30 päivän suunnitelma", "#plan"],
         ["Kouluttaja", "#trainer"],
         ["UKK", "#faq"],
       ],
@@ -77,11 +76,11 @@ export const fi: Content = {
     eyebrow: "Toimitusjohtajille ja perustajille · Helsinki · Tallinna · Verkossa",
     h1a: "Tekoälykoulutus toimitusjohtajille",
     h1b: "",
-    sub: "Käytännönläheinen 6 tunnin työpaja toimitusjohtajille, ryhmässä vain 1–2 henkeä. Ota mukaan kannettava ja oikeat työtehtäväsi. Lähdet niin, että Claude tai ChatGPT on käyttöönotettu osaksi arkeasi, ja sinulla on 30 päivän suunnitelma tekoälyn viemiseksi johtoryhmääsi.",
+    sub: "Käytännönläheinen 6 tunnin työpaja toimitusjohtajille, ryhmässä vain 1–2 henkeä. Ota mukaan kannettava ja oikeat työtehtäväsi. Lähdet niin, että Claude tai ChatGPT on käyttöönotettu osaksi arkeasi ja sinulla on toimivia käyttötapauksia omalla materiaalillasi.",
     facts: ["6 tuntia", "1–2 johtajaa ryhmässä", "Helsinki, Tallinna tai verkossa", "suomeksi, viroksi tai englanniksi", "500 €"],
   },
   tickerLabel: "Työstät näitä",
-  ticker: ["Hallitusmuistio", "Sijoittajapäivitys", "Sähköpostitiivistelmä", "Aamukatsaus", "Kokoukseen valmistautuminen", "Kilpailijakatsaus", "Myyntianalyysi", "Päätöksenteon tuki", "Toinen kehote", "Roolikuvaus tekoälylle", "Viikoittainen tilannekuva", "30 päivän suunnitelma"],
+  ticker: ["Hallitusmuistio", "Sijoittajapäivitys", "Sähköpostitiivistelmä", "Aamukatsaus", "Kokoukseen valmistautuminen", "Kilpailijakatsaus", "Myyntianalyysi", "Päätöksenteon tuki", "Toinen kehote", "Roolikuvaus tekoälylle", "Viikoittainen tilannekuva"],
   problem: {
     h2: "Tiimisi katsoo, miten itse käytät tekoälyä",
     p: [
@@ -97,15 +96,14 @@ export const fi: Content = {
   },
   outcome: {
     eyebrow: "Lopputulos",
-    h2a: "Mitä saat",
-    h2b: "mukaasi",
+    h2a: "Rakenna järjestelmä,",
+    h2b: "joka antaa aikasi takaisin",
     intro: "Kaikki rakentuu omille dokumenteillesi ja päätöksillesi, joten voit käyttää sitä jo seuraavana aamuna.",
     items: [
       { title: "Oma tekoälytyökalupakkisi, valmiiksi asetettuna", text: "Avustaja, haku, kokousmuistiinpanot ja puheohjaus kannettavalla ja puhelimella, yhdistettynä sähköpostiisi ja kalenteriisi.", chips: ["Avustaja", "Haku", "Kokousmuistiinpanot", "Puhe", "Sähköposti + kalenteri"] },
       { title: "Roolikuvauksesi tekoälylle", text: "1–2 sivun dokumentti, joka kertoo tekoälylle, kuka olet, miten kirjoitat ja mitä yrityksesi tekee. Se parantaa jokaista vastausta ensimmäisestä päivästä alkaen.", chips: ["Kuka olet", "Miten kirjoitat", "Mitä yrityksesi tekee"] },
       { title: "1–3 toimivaa käyttötapausta omalla materiaalillasi", text: "Hallitusmuistio, jonka toinen kehote tarkastaa, analyysi omista myyntiluvuistasi ja päätös, joka on sinulla juuri nyt edessä.", chips: ["Hallitusmuistio", "Myyntianalyysi", "Oikea päätös"] },
       { title: "Yksi toimiva automaatio", text: "Esimerkiksi päivittäinen tiivistelmä sähköposteistasi, jotta et enää elä sähköpostissa.", chips: ["Sähköpostitiivistelmä", "Aamukatsaus", "Kokouspaketti"] },
-      { title: "30 päivän suunnitelma", text: "Viikko viikolta, kunnes tekoäly on tapa ja johtoryhmäsi seuraa esimerkkiäsi.", chips: ["Viikko 1", "Viikko 2", "Viikko 3", "Viikko 4"] },
     ],
   },
   agenda: {
@@ -120,7 +118,7 @@ export const fi: Content = {
       { time: "1:30–2:30", title: "Ajattele → Jalosta → Varmista", text: "Yksinkertainen menetelmä tekoälyn käyttämiseen ajattelukumppanina ilman, että ulkoistat harkintasi. Ensimmäinen kehote tekee työn, toinen saa tekoälyn etsimään omia virheitään. Harjoittelet omalla hallitusmuistiollasi tai sijoittajapäivityksellä.", chips: ["Ajattele", "Jalosta", "Toinen kehote"] },
       { time: "3:15–4:30", title: "Sinun lukusi ja sinun markkinasi", text: "Analysoit myynnin vientitiedostoa: mitkä asiakkaat ja tuotteet tuottavat sinulle eniten, kasvaako myynti oikeasti vai vain kausivaihtelun mukana ja kenen tilaukset ovat alkaneet pienentyä. Sen jälkeen kilpailijakatsaus ja päätöksenteon tuki kysymykseen, joka sinulla on juuri nyt edessä.", chips: ["Myyntianalyysi", "Asiakaspoistuma", "Kilpailijakatsaus"] },
       { time: "4:30–5:15", title: "Automaatiot, jotka toimivat ilman sinua", text: "Rakennat yhden: sähköpostitiivistelmän, aamukatsauksen tai kokoukseen valmistautumisen paketin.", chips: ["Sähköpostitiivistelmä", "Aamukatsaus", "Automaatio käynnissä"] },
-      { time: "5:15–6:00", title: "Organisaation johtaminen", text: "Viisi kysymystä johtoryhmällesi, pelisäännöt (tietoturva, data, harkinta) ja 30 päivän suunnitelmasi.", chips: ["5 kysymystä johtoryhmälle", "Pelisäännöt", "30 päivän suunnitelma"] },
+      { time: "5:15–6:00", title: "Organisaation johtaminen", text: "Viisi kysymystä johtoryhmällesi sekä pelisäännöt tietoturvaan, dataan ja harkintaan.", chips: ["5 kysymystä johtoryhmälle", "Pelisäännöt"] },
     ],
   },
   quote: {
@@ -150,21 +148,6 @@ export const fi: Content = {
       { t: "Jalosta", text: "Käytä tekoälyä logiikan koetteluun, syvyyden lisäämiseen ja sävyn hiomiseen." },
       { t: "Varmista", text: "Lähetä toinen kehote (prompt), joka saa tekoälyn toimimaan kriittisenä hallituksen jäsenenä ja etsimään omia virheitään. Tarkista faktat ja lähteet, tee sitten lopullinen päätös. Sinä olet tekijä." },
     ],
-  },
-  plan: {
-    eyebrow: "Työpajan jälkeen",
-    h2a: "Sinun",
-    h2b: "30 päivän suunnitelmasi",
-    week: "Viikko",
-    focus: "Painopiste",
-    result: "Tulos",
-    rows: [
-      { focus: "Käytä tekoälyä päivittäin yhteen käyttötapaukseen", result: "Näytät asetuksesi tiimillesi" },
-      { focus: "Lisää yksi yhteinen työnkulku assistenttisi tai oikean kätesi kanssa", result: "Yksi tekoälyn avulla tehty tuotos on valmis" },
-      { focus: "Esitä johtoryhmällesi yksi tekoälykysymys", result: "Yrityksen tekoälykeskustelu on alkanut" },
-      { focus: "Pidä se, mikä toimii, jätä loput", result: "Oma yhden sivun kuvaus tekoälytyökaluistasi" },
-    ],
-    included: "Sisältyy hintaan: kaksi seurantasähköpostia 30 päivän aikana sekä ryhmän seurantapuhelu 30. päivänä.",
   },
   trainer: {
     eyebrow: "Kouluttaja",

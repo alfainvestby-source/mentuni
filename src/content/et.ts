@@ -5,7 +5,7 @@ export const et: Content = {
   lang: "et" as Lang,
   seo: {
     title: "AI koolitus ettevõtte juhile Tallinnas ja veebis | Mentuni",
-    description: "Praktiline 6-tunnine AI koolitus juhtidele, 1–2 juhti grupis. Seadista Claude või ChatGPT, saa töötavad kasutusjuhud oma materjalil ja 30 päeva plaan. 500 €.",
+    description: "Praktiline 6-tunnine AI koolitus juhtidele, 1–2 juhti grupis. Seadista Claude või ChatGPT ja saa töötavad kasutusjuhud oma materjalil. 500 €.",
     ogTitle: "AI koolitus ettevõtte juhile | Mentuni",
     ogDescription: "6 tundi praktilist tööd, 1–2 juhti grupis. Lahkud nii, et AI on seadistatud ja töötab sinu igapäevatöös.",
     keywords: "AI koolitus juhtidele, tehisintellekti koolitus, ChatGPT koolitus, Claude koolitus, AI töötuba Tallinn, tehisintellekt tegevjuhile",
@@ -46,12 +46,11 @@ export const et: Content = {
       required: "Palun sisesta oma nimi ja kehtiv e-posti aadress.",
     },
     footer: {
-      tagline: "Praktilised AI-töötoad tegevjuhtidele ja asutajatele. Väikesed grupid, sinu enda töö, 30 päeva plaan.",
+      tagline: "Praktilised AI-töötoad tegevjuhtidele ja asutajatele. Väikesed grupid, sinu enda töö.",
       contact: "Kontakt",
       workshop: "Töötuba",
       links: [
         ["Päevakava", "#agenda"],
-        ["30 päeva plaan", "#plan"],
         ["Koolitaja", "#trainer"],
         ["KKK", "#faq"],
       ],
@@ -77,11 +76,11 @@ export const et: Content = {
     eyebrow: "Tegevjuhtidele ja asutajatele · Tallinn · Helsingi · Veebis",
     h1a: "AI koolitus ettevõtte juhile",
     h1b: "",
-    sub: "Praktiline 6-tunnine töötuba tegevjuhtidele, grupis vaid 1–2 inimest. Võta kaasa sülearvuti ja oma päris töö. Lahkud nii, et Claude või ChatGPT on seadistatud ja sinu igapäevatöös kasutusel, ning sul on 30 päeva plaan, kuidas AI oma juhtkonda viia.",
+    sub: "Praktiline 6-tunnine töötuba tegevjuhtidele, grupis vaid 1–2 inimest. Võta kaasa sülearvuti ja oma päris töö. Lahkud nii, et Claude või ChatGPT on seadistatud ja sinu igapäevatöös kasutusel ning sul on töötavad kasutusjuhud oma materjalil.",
     facts: ["6 tundi", "1–2 juhti grupis", "Tallinn, Helsingi või veebis", "eesti, soome või inglise keeles", "500 €"],
   },
   tickerLabel: "Töötad nende kallal",
-  ticker: ["Nõukogu memo", "Investoriuuendus", "Postkasti kokkuvõte", "Hommikune ülevaade", "Koosolekuks valmistumine", "Konkurentide ülevaade", "Müügianalüüs", "Otsuste tugi", "Teine prompt", "Rollikirjeldus AI-le", "Iganädalane äri pulss", "30 päeva plaan"],
+  ticker: ["Nõukogu memo", "Investoriuuendus", "Postkasti kokkuvõte", "Hommikune ülevaade", "Koosolekuks valmistumine", "Konkurentide ülevaade", "Müügianalüüs", "Otsuste tugi", "Teine prompt", "Rollikirjeldus AI-le", "Iganädalane äri pulss"],
   problem: {
     h2: "Sinu meeskond vaatab, kuidas sina AI-d kasutad",
     p: [
@@ -97,15 +96,14 @@ export const et: Content = {
   },
   outcome: {
     eyebrow: "Tulemus",
-    h2a: "Millega sa",
-    h2b: "lahkud",
+    h2a: "Ehita süsteem,",
+    h2b: "mis annab sulle aja tagasi",
     intro: "Kõik tehakse sinu enda dokumentide ja otsustega, nii et saad seda kasutada juba järgmisel hommikul.",
     items: [
       { title: "Sinu isiklik AI-töövahendite komplekt, seadistatud", text: "Assistent, otsing, koosolekumärkmed ja häälkäsklused sülearvutis ja telefonis, ühendatud sinu e-posti ja kalendriga.", chips: ["Assistent", "Otsing", "Koosolekumärkmed", "Hääl", "E-post + kalender"] },
       { title: "Sinu rollikirjeldus AI-le", text: "1–2-leheküljeline dokument, mis õpetab AI-le, kes sa oled, kuidas sa kirjutad ja millega su ettevõte tegeleb. See teeb iga vastuse esimesest päevast paremaks.", chips: ["Kes sa oled", "Kuidas sa kirjutad", "Millega ettevõte tegeleb"] },
       { title: "1–3 töötavat kasutusjuhtu sinu enda materjalil", text: "Nõukogu memo, mille kontrollib teine prompt, analüüs sinu enda müügiandmetest ja otsus, mis sul praegu ees seisab.", chips: ["Nõukogu memo", "Müügianalüüs", "Päris otsus"] },
       { title: "Üks töötav automatiseering", text: "Näiteks igapäevane postkasti kokkuvõte, et sa ei elaks enam e-postis.", chips: ["Postkasti kokkuvõte", "Hommikune ülevaade", "Koosolekupakett"] },
-      { title: "30 päeva plaan", text: "Nädal-nädalalt, kuni AI on harjumus ja su juhtkond järgib sinu eeskuju.", chips: ["1. nädal", "2. nädal", "3. nädal", "4. nädal"] },
     ],
   },
   agenda: {
@@ -120,7 +118,7 @@ export const et: Content = {
       { time: "1:30–2:30", title: "Mõtle → Täienda → Kontrolli", text: "Lihtne meetod AI kasutamiseks mõttepartnerina, ilma et annaksid oma otsustusvõime käest. Esimene prompt teeb töö ära, teine paneb AI enda vigu otsima. Harjutad oma nõukogu memo või investoriuuenduse peal.", chips: ["Mõtle", "Täienda", "Teine prompt"] },
       { time: "3:15–4:30", title: "Sinu numbrid ja sinu turg", text: "Analüüsid müügiandmete väljavõtet: millised kliendid ja tooted teenivad sulle kõige rohkem, kas müük kasvab päriselt või ainult hooajaga ja kellega on tellimused hakanud vähenema. Seejärel konkurentide ülevaade ja otsuste tugi küsimusele, mis sul praegu ees on.", chips: ["Müügianalüüs", "Klientide lahkumine", "Konkurentide ülevaade"] },
       { time: "4:30–5:15", title: "Automatiseeringud, mis töötavad ilma sinuta", text: "Ehitad ühe: postkasti kokkuvõte, hommikune ülevaade või koosolekuks valmistumise pakett.", chips: ["Postkasti kokkuvõte", "Hommikune ülevaade", "Automatiseering töötab"] },
-      { time: "5:15–6:00", title: "Organisatsiooni juhtimine", text: "Viis küsimust, mida oma juhtkonnale esitada, turvapiirid (andmed, turvalisus, otsustusvõime) ja sinu 30 päeva plaan.", chips: ["5 küsimust juhtkonnale", "Turvapiirid", "30 päeva plaan"] },
+      { time: "5:15–6:00", title: "Organisatsiooni juhtimine", text: "Viis küsimust, mida oma juhtkonnale esitada, ning turvapiirid andmetele, turvalisusele ja otsustusvõimele.", chips: ["5 küsimust juhtkonnale", "Turvapiirid"] },
     ],
   },
   quote: {
@@ -150,21 +148,6 @@ export const et: Content = {
       { t: "Täienda", text: "Kasuta AI-d, et loogikat proovile panna, sügavust lisada ja tooni kohandada." },
       { t: "Kontrolli", text: "Saada teine prompt, mis paneb AI kriitilise nõukogu liikmena enda vigu otsima. Kontrolli fakte ja allikaid, tee siis lõplik otsus. Autor oled sina." },
     ],
-  },
-  plan: {
-    eyebrow: "Pärast töötuba",
-    h2a: "Sinu",
-    h2b: "30 päeva plaan",
-    week: "Nädal",
-    focus: "Fookus",
-    result: "Tulemus",
-    rows: [
-      { focus: "Kasuta AI-d iga päev ühe kasutusjuhu jaoks", result: "Näitad oma seadistust meeskonnale" },
-      { focus: "Lisa üks jagatud töövoog oma assistendi või parema käega", result: "Üks AI abil valminud töö on üle antud" },
-      { focus: "Esita oma juhtkonnale üks AI-küsimus", result: "Ettevõttes on AI-vestlus alanud" },
-      { focus: "Jäta alles see, mis töötab, ülejäänu jäta kõrvale", result: "Sinu enda „AI-komplekti“ üheleheküljeline kokkuvõte" },
-    ],
-    included: "Sisaldub: kaks vahekontrolli e-kirja 30 päeva jooksul ja grupi järelkõne 30. päeval.",
   },
   trainer: {
     eyebrow: "Koolitaja",

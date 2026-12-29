@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { CONTENT } from "../content";
 import Consent from "../components/Consent";
 import Nav from "../components/Nav";
-import { Agenda, Audience, Details, Faq, FloatingCta, Footer, Hero, Marquee, Method, Outcome, Plan, Problem, Trainer } from "../components/Sections";
+import { Agenda, Audience, Details, Faq, FloatingCta, Footer, Hero, Marquee, Method, Outcome, Problem, Trainer } from "../components/Sections";
 import { LOCALE, type Lang } from "../lib/i18n";
 
 export default function Landing({ lang }: { lang: Lang }) {
@@ -23,7 +23,6 @@ export default function Landing({ lang }: { lang: Lang }) {
         <Agenda c={c} />
         <Method c={c} />
         <Audience c={c} />
-        <Plan c={c} />
         <Trainer c={c} />
         <Details c={c} lang={lang} />
         <Faq c={c} />

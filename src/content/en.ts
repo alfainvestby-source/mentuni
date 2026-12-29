@@ -5,7 +5,7 @@ export const en = {
   seo: {
     title: "AI Training for CEOs in Tallinn, Helsinki and Online | Mentuni",
     description:
-      "Hands-on 6-hour AI training for CEOs and founders in groups of 1–2. Set up Claude or ChatGPT, get working use cases on your own material and a 30-day plan. €500.",
+      "Hands-on 6-hour AI training for CEOs and founders in groups of 1–2. Set up Claude or ChatGPT and get working use cases on your own material. €500.",
     ogTitle: "AI training for CEOs | Mentuni",
     ogDescription: "6 hours hands-on, 1–2 CEOs per group. You leave with AI set up and working in your daily routine.",
     keywords: "AI workshop for CEOs, AI training for executives, ChatGPT for CEOs, Claude for executives, AI for founders Tallinn, AI leadership Helsinki",
@@ -46,12 +46,11 @@ export const en = {
       required: "Please fill in your name and a valid email.",
     },
     footer: {
-      tagline: "Hands-on AI workshops for CEOs and founders. Small groups, your own work, a 30-day plan.",
+      tagline: "Hands-on AI workshops for CEOs and founders. Small groups, your own work.",
       contact: "Contact",
       workshop: "Workshop",
       links: [
         ["Agenda", "#agenda"],
-        ["30-day plan", "#plan"],
         ["Trainer", "#trainer"],
         ["FAQ", "#faq"],
       ],
@@ -77,11 +76,11 @@ export const en = {
     eyebrow: "For CEOs and founders · Tallinn · Helsinki · Online",
     h1a: "AI training for CEOs",
     h1b: "",
-    sub: "A hands-on 6-hour workshop for CEOs, in groups of just 1–2. Bring your laptop and your real work. You leave with Claude or ChatGPT set up in your daily routine and a 30-day plan for bringing AI to your leadership team.",
+    sub: "A hands-on 6-hour workshop for CEOs, in groups of just 1–2. Bring your laptop and your real work. You leave with Claude or ChatGPT set up in your daily routine and working use cases on your own material.",
     facts: ["6 hours", "1–2 CEOs per group", "Tallinn, Helsinki or online", "Estonian, Finnish or English", "€500"],
   },
   tickerLabel: "You'll work on",
-  ticker: ["Board memo", "Investor update", "Inbox digest", "Morning briefing", "Meeting prep", "Competitor brief", "Sales analysis", "Decision support", "Second prompt", "Role Context Document", "Weekly business pulse", "30-day plan"],
+  ticker: ["Board memo", "Investor update", "Inbox digest", "Morning briefing", "Meeting prep", "Competitor brief", "Sales analysis", "Decision support", "Second prompt", "Role Context Document", "Weekly business pulse"],
   problem: {
     h2: "Your team watches how you use AI",
     p: [
@@ -97,15 +96,14 @@ export const en = {
   },
   outcome: {
     eyebrow: "Outcome",
-    h2a: "What you",
-    h2b: "walk out with",
+    h2a: "Build a system",
+    h2b: "that gives you time back",
     intro: "Everything is built on your own documents and decisions, so you can use it the next morning.",
     items: [
       { title: "Your personal AI stack, configured", text: "Assistant, search, meeting notes and voice set up on your laptop and phone, connected to your email and calendar.", chips: ["Assistant", "Search", "Meeting notes", "Voice", "Email + calendar"] },
       { title: "Your Role Context Document", text: "A 1–2 page brief that teaches your AI who you are, how you write and what your company does. It makes every answer better from day one.", chips: ["Who you are", "How you write", "What your company does"] },
       { title: "1–3 working use cases on your own material", text: "A board memo checked by a second prompt, an analysis of your own sales numbers and a decision you're facing right now.", chips: ["Board memo", "Sales analysis", "Live decision"] },
       { title: "One automation running", text: "For example, a daily inbox digest so you stop living in your email.", chips: ["Inbox digest", "Morning briefing", "Meeting-prep pack"] },
-      { title: "A 30-day plan", text: "Week by week, until AI is a habit and your leadership team is following you.", chips: ["Week 1", "Week 2", "Week 3", "Week 4"] },
     ],
   },
   agenda: {
@@ -120,7 +118,7 @@ export const en = {
       { time: "1:30–2:30", title: "Think → Refine → Validate", text: "A simple method for using AI as a thought partner without outsourcing your judgment. The first prompt does the work, the second makes the AI hunt for its own mistakes. Practice on your own board memo or investor update.", chips: ["Think", "Refine", "Second prompt"] },
       { time: "3:15–4:30", title: "Your numbers and your market", text: "Analyse a sales export: which customers and products earn you the most, whether sales really grow or just follow the season, and whose orders have started to shrink. Then a competitor brief and decision support for a question you're facing.", chips: ["Sales analysis", "Customer churn", "Competitor brief"] },
       { time: "4:30–5:15", title: "Automations that run without you", text: "Build one: an inbox digest, a morning briefing or a meeting-prep pack.", chips: ["Inbox digest", "Morning briefing", "Automation live"] },
-      { time: "5:15–6:00", title: "Leading the organisation", text: "Five questions to put to your leadership team, guardrails (security, data, judgment) and your 30-day plan.", chips: ["5 team questions", "Guardrails", "30-day plan"] },
+      { time: "5:15–6:00", title: "Leading the organisation", text: "Five questions to put to your leadership team, and guardrails for security, data and judgment.", chips: ["5 team questions", "Guardrails"] },
     ],
   },
   quote: {
@@ -150,21 +148,6 @@ export const en = {
       { t: "Refine", text: "Use AI to stress-test the logic, add depth and adapt the tone." },
       { t: "Validate", text: "Send a second prompt that makes the AI act as a sceptical board member and look for its own mistakes. Check facts and sources, then make the final call. You stay the author." },
     ],
-  },
-  plan: {
-    eyebrow: "After the workshop",
-    h2a: "Your",
-    h2b: "30-day plan",
-    week: "Week",
-    focus: "Focus",
-    result: "Result",
-    rows: [
-      { focus: "Use AI daily on one use case", result: "You show your setup to your team" },
-      { focus: "Add one shared workflow with your assistant or Chief of Staff", result: "One AI-made deliverable shipped" },
-      { focus: "Put one AI question to your leadership team", result: "Company AI conversation started" },
-      { focus: "Keep what works, drop the rest", result: "Your own \"AI stack\" one-pager" },
-    ],
-    included: "Included: two check-in emails during the 30 days, plus a group follow-up call at day 30.",
   },
   trainer: {
     eyebrow: "Trainer",
